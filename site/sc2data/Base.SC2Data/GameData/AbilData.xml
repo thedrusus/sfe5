@@ -10,6 +10,8 @@
         </Cost>
         <TargetFilters index="0" value="Ground,Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="7"/>
     </CAbilEffectTarget>
     <CAbilEffectInstant id="AberArmor">
         <AbilSetId value="Aberration Armor"/>
@@ -69,7 +71,7 @@
         <Flags index="AutoCast" value="1"/>
         <Flags index="AutoCastOn" value="1"/>
         <Cost>
-            <Vital index="Energy" value="50"/>
+            <Vital index="Energy" value="0"/>
             <Cooldown TimeUse="8"/>
         </Cost>
         <Range value="10"/>
@@ -1475,7 +1477,7 @@
         <Flags index="AutoCast" value="1"/>
         <Flags index="AutoCastOn" value="1"/>
         <Cost>
-            <Vital index="Energy" value="40"/>
+            <Vital index="Energy" value="0"/>
             <Charge Location="Unit"/>
             <Cooldown TimeUse="3"/>
         </Cost>
@@ -1494,7 +1496,7 @@
         <Flags index="AutoCastOn" value="1"/>
         <Flags index="Transient" value="1"/>
         <Cost>
-            <Vital index="Energy" value="40"/>
+            <Vital index="Energy" value="0"/>
             <Charge Link="Abil/KarassPsiStorm"/>
             <Cooldown Link="Abil/KarassPsiStorm" TimeUse="3"/>
         </Cost>
@@ -1519,7 +1521,7 @@
         <Flags index="AutoCastOn" value="1"/>
         <Flags index="RequireTargetVision" value="0"/>
         <Cost>
-            <Vital index="Energy" value="40"/>
+            <Vital index="Energy" value="0"/>
             <Charge Link="Abil/ZeratulBlink"/>
             <Cooldown Link="Abil/ZeratulBlink" TimeUse="7"/>
         </Cost>
@@ -1539,7 +1541,7 @@
         <Flags index="AutoCastOn" value="1"/>
         <Flags index="Transient" value="1"/>
         <Cost>
-            <Vital index="Energy" value="40"/>
+            <Vital index="Energy" value="0"/>
             <Charge Link=""/>
             <Cooldown TimeUse="4"/>
         </Cost>
@@ -1554,7 +1556,7 @@
         <Flags index="AutoCastOn" value="1"/>
         <Flags index="Transient" value="1"/>
         <Cost>
-            <Vital index="Energy" value="50"/>
+            <Vital index="Energy" value="0"/>
             <Charge Link="Abil/SpawnBanelings"/>
             <Cooldown>
                 <Link value="SpawnBanelings"/>
@@ -2058,7 +2060,7 @@
     <CAbilEffectInstant id="GuardianShield22">
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
         <DataCollection value="GuardianShield"/>
-        <Effect index="0" value="GuardianShieldPersistent2"/>
+        <Effect index="0" value="GuardianShieldSet2"/>
         <Flags index="AllowMovement" value="1"/>
         <Flags index="AutoCast" value="1"/>
         <Flags index="AutoCastOn" value="1"/>
@@ -2074,6 +2076,7 @@
             <Charge Link="Abil/GuardianShield"/>
             <Cooldown Link="Abil/GuardianShield"/>
         </InterruptCost>
+        <AutoCastValidatorArray value="GuardianShieldBubbleInactive2"/>
         <AutoCastRange value="10"/>
         <Marker Link="Abil/GuardianShield"/>
         <AINotifyEffect value=""/>
@@ -3024,7 +3027,8 @@
         <Range value="0.5"/>
         <Arc value="14.9963"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="DeadlyBite"/>
-    </CAbilEffectTarget>    <CAbilEffectTarget id="DeadlyBiteBoss">
+    </CAbilEffectTarget>
+    <CAbilEffectTarget id="DeadlyBiteBoss">
         <Alignment value="Negative"/>
         <OrderArray index="0" Model="Assets\UI\Cursors\WayPointConfirmSwarm\WayPointConfirmSwarm.m3"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
@@ -3040,7 +3044,6 @@
         <Arc value="14.9963"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="DeadlyBiteBoss"/>
     </CAbilEffectTarget>
-
     <CAbilEffectInstant id="Vacuum2">
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
         <Effect index="0" value="VacuumAB2"/>
@@ -3398,6 +3401,9 @@
         <CursorEffect index="0" value="ConcussiveBarrageSlowSearch"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="ConcussiveBarrage"/>
         <Flags index="AutoCast" value="1"/>
+        <Flags index="ChannelingMinimum" value="0"/>
+        <Flags index="Transient" value="1"/>
+        <Flags index="TransientPreferred" value="1"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
         <AutoCastRange value="7"/>
     </CAbilEffectTarget>
@@ -3543,6 +3549,7 @@
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
         <Effect index="0" value="MortarStrikePersistent"/>
         <Flags index="AutoCast" value="1"/>
+        <Flags index="Transient" value="1"/>
         <Cost>
             <Vital index="Energy" value="50"/>
             <Cooldown TimeUse="7"/>
@@ -3720,6 +3727,7 @@
         <CursorEffect value="BalefulBarrageWarningDummySearch"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="BalefulBarrage"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
     </CAbilEffectTarget>
     <CAbilEffectTarget id="RavagerCorrosiveBile23">
         <Alignment value="Negative"/>
@@ -4265,7 +4273,7 @@
         <ExternalAngle value="225"/>
         <ExternalAngle value="270"/>
         <ExternalAngle value="315"/>
-        <MaxCount value="5"/>
+        <MaxCount value="1"/>
         <Alert value="NoAlert"/>
     </CAbilArmMagazine>
     <CAbilEffectTarget id="LaserWaser">
@@ -4296,6 +4304,7 @@
         <AINotifyEffect value="RaynorSnipe"/>
         <ProgressButtonArray index="Prep" value="LaserWaser"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="LaserWaser"/>
+        <Flags index="AutoCast" value="1"/>
     </CAbilEffectTarget>
     <CAbilEffectTarget id="PlaceSpotterBeacon">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
@@ -4543,6 +4552,9 @@
         <ShowProgressArray index="Prep" value="1"/>
         <ProgressButtonArray index="Prep" value="LaserBeam"/>
         <RangeSlop value="20"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="14"/>
+        <AutoCastFilters value="Ground,Visible;Self,Player,Ally,Neutral,User1,Missile,Item,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
     </CAbilEffectTarget>
     <CAbilArmMagazine id="InfestedCivilian" parent="MakeServitors">
         <Name value="Abil/Name/InfestedCivilian"/>
@@ -4982,7 +4994,7 @@
         <ExternalAngle value="225"/>
         <ExternalAngle value="270"/>
         <ExternalAngle value="315"/>
-        <MaxCount value="10"/>
+        <MaxCount value="4"/>
         <Alert value="NoAlert"/>
     </CAbilArmMagazine>
     <CAbilEffectTarget id="TestTarget">
@@ -6214,6 +6226,7 @@
         <Marker Link="Abil/DutchPlaceTurret2"/>
         <AINotifyEffect value="DutchPlaceTurret2"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="PlaceDevastationTurret" Requirements="DevasationTurret"/>
+        <Placeholder value="DevastationTurret"/>
         <PlaceUnit value="DevastationTurret"/>
         <AutoCastAcquireLevel value="Defensive"/>
         <AutoCastRange value="7"/>
@@ -6226,7 +6239,7 @@
     <CAbilEffectTarget id="BorderCannon" parent="DevastationTurret">
         <Name value="Abil/Name/BorderCannon"/>
         <DataCollection value="BuildAutoTurret"/>
-        <Effect index="0" value="HGSplashSetAbilBorderCannon"/>
+        <Effect index="0" value="BorderCannonRelease"/>
         <Cost index="0">
             <Vital index="Energy" value="15"/>
             <Charge>
@@ -6538,11 +6551,12 @@
             <Vital index="Energy" value="0"/>
             <Cooldown TimeUse="6"/>
         </Cost>
-        <TargetFilters index="0" value="Visible;Self,Player,Ally,Enemy,Heroic,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <TargetFilters index="0" value="Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
         <Range index="0" value="1"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="MindBlast332"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,Air,User1,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem,NeutralHostile"/>
         <AutoCastRange value="3"/>
+        <Flags index="AutoCast" value="1"/>
     </CAbilEffectTarget>
     <CAbilEffectInstant id="PrimalEvolution" parent="Stimpack">
         <Name value="Abil/Name/PrimalEvolution"/>
@@ -6578,6 +6592,9 @@
         <CmdButtonArray index="Execute" DefaultButtonFace="LightTheGunpowder">
             <Flags index="ToSelection" value="1"/>
         </CmdButtonArray>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="1"/>
+        <AutoCastValidatorArray value="TargetNearby6Range"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="LastBastion" parent="Stimpack">
         <Name value="Abil/Name/LastBastion"/>
@@ -6961,7 +6978,7 @@
         <CmdButtonArray index="Execute" DefaultButtonFace="HyperionYamatoGun3"/>
         <Cost>
             <Vital index="Energy" value="50"/>
-            <Cooldown TimeUse="8"/>
+            <Cooldown TimeUse="5"/>
         </Cost>
         <AutoCastRange value="14"/>
         <TargetFilters value="-;Self,Player,Ally,Neutral,Missile,Dead,Invulnerable"/>
@@ -7202,6 +7219,7 @@
         <Marker Link="Abil/DutchPlaceTurret2"/>
         <AINotifyEffect value="DutchPlaceTurret2"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="DutchPlaceTurret222" Requirements="MedStation"/>
+        <Placeholder value="DevestationTurret2"/>
         <PlaceUnit value="DevestationTurret2"/>
         <Range index="0" value="7"/>
         <AutoCastAcquireLevel value="Defensive"/>
@@ -7266,7 +7284,7 @@
     </CAbilEffectTarget>
     <CAbilEffectTarget id="SJHyperionBlink2">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
-        <Effect index="0" value="SJHyperionBlinkSet2"/>
+        <Effect index="0" value="SJHyperionBlinkDepartSet"/>
         <Flags index="BestUnit" value="0"/>
         <Flags index="RequireTargetVision" value="0"/>
         <Cost>
@@ -7312,6 +7330,8 @@
         <AINotifyEffect value=""/>
         <CmdButtonArray index="Execute" DefaultButtonFace="WarpedLandscape"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="8"/>
     </CAbilEffectTarget>
     <CAbilArmMagazine id="HeroPet">
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
@@ -7582,10 +7602,13 @@
             <Vital index="Energy" value="30"/>
             <Cooldown TimeUse="19"/>
         </Cost>
-        <TargetFilters index="0" value="Visible;Self,Player,Ally,Enemy,Heroic,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <TargetFilters index="0" value="Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
         <FinishTime index="0" value="0.2"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="MindBlast33"/>
         <CursorEffect index="0" value="MindBlastSearch33"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="9"/>
+        <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Item,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
     </CAbilEffectTarget>
     <CAbilTransport id="RegenerativeNestTransport">
         <AbilSetId value="ULdS"/>
@@ -8337,6 +8360,8 @@
             <Cooldown Link="Abil/StenchWave" TimeUse="18"/>
         </Cost>
         <CmdButtonArray index="Execute" DefaultButtonFace="StenchWave" State="Available" Requirements=""/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastValidatorArray value="TargetNearby6Range"/>
     </CAbilEffectInstant>
     <CAbilEffectInstant id="FesteringMaggotsCreate">
         <EditorCategories value="AbilityorEffectType:Units"/>
@@ -8370,9 +8395,9 @@
         <Effect index="0" value="CrazedLeapStart"/>
         <Flags index="AbortOnAllianceChange" value="0"/>
         <Cost>
-            <Vital index="Energy" value="50"/>
+            <Vital index="Energy" value="20"/>
             <Charge Link="Abil/CrazedLeap"/>
-            <Cooldown Link="Abil/DeadlyLeap" TimeUse="15"/>
+            <Cooldown Link="Abil/DeadlyLeap" TimeUse="5"/>
         </Cost>
         <Range value="10"/>
         <TrackingArc value="360"/>
@@ -8380,6 +8405,9 @@
         <IgnoreFilters value="Ground;Self"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="CrazedLeap"/>
         <TargetFilters value="-;Player,Ally,Neutral"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="10"/>
+        <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Item,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
     </CAbilEffectTarget>
     <CAbilBehavior id="PsionicBurn">
         <OrderArray index="0">
@@ -8458,14 +8486,16 @@
         <Effect index="0" value="LaserGuided90mmCannonApplyBuff"/>
         <Cost index="0">
             <Vital index="Life" value="0"/>
-            <Vital index="Energy" value="75"/>
+            <Vital index="Energy" value="35"/>
             <Charge Link="Abil/LaserGuidedCannon"/>
-            <Cooldown Link="Abil/LaserGuidedCannon" TimeUse="60"/>
+            <Cooldown Link="Abil/LaserGuidedCannon" TimeUse="10"/>
         </Cost>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,Enemy,Missile,Item,Stasis,UnderConstruction,Dead,Hidden,Invulnerable"/>
         <AutoCastRange value="1"/>
         <AutoCastValidatorArray value="CasterHasOrders"/>
+        <AutoCastValidatorArray value="LaserGuidedCannonTank"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="LaserGuidedCannon" State="Available" Requirements=""/>
+        <Flags index="AutoCast" value="1"/>
     </CAbilEffectInstant>
     <CAbilEffectTarget id="OracleRevelation2">
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
@@ -8480,6 +8510,9 @@
         <CastOutroTime value="0.5"/>
         <CursorEffect value="OracleRevelationSearch"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="OracleRevelation2"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="9"/>
+        <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Item,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
     </CAbilEffectTarget>
     <CAbilEffectInstant id="PreserverShield" parent="GuardianShield">
         <Name value="Abil/Name/PreserverShield"/>
@@ -8602,6 +8635,8 @@
         <AINotifyEffect value="TemporalFieldCreatePersistent"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="TemporalField2"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="9"/>
     </CAbilEffectTarget>
     <CAbilMorph id="ThorAPMode2">
         <OrderArray index="0">
@@ -8764,7 +8799,7 @@
         <CmdButtonArray index="Execute" DefaultButtonFace="VengefulGuardian"/>
         <Cost>
             <Vital index="Energy" value="75"/>
-            <Cooldown TimeUse="22"/>
+            <Cooldown TimeUse="18"/>
         </Cost>
         <Flags index="AutoCast" value="1"/>
         <Flags index="Transient" value="1"/>
@@ -10127,14 +10162,16 @@
         <Effect index="0" value="LaserGuidedCannonApplyBuff"/>
         <Cost index="0">
             <Vital index="Life" value="0"/>
-            <Vital index="Energy" value="75"/>
+            <Vital index="Energy" value="35"/>
             <Charge Link="Abil/LaserGuidedCannon"/>
-            <Cooldown Link="Abil/LaserGuidedCannon" TimeUse="60"/>
+            <Cooldown Link="Abil/LaserGuidedCannon" TimeUse="10"/>
         </Cost>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,Enemy,Missile,Item,Stasis,UnderConstruction,Dead,Hidden,Invulnerable"/>
         <AutoCastRange value="1"/>
         <AutoCastValidatorArray value="CasterHasOrders"/>
+        <AutoCastValidatorArray value="LaserGuidedCannonShock"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="LaserGuidedCannon" State="Available" Requirements=""/>
+        <Flags index="AutoCast" value="1"/>
     </CAbilEffectInstant>
     <CAbilEffectTarget id="TimeLord">
         <EditorCategories value="AbilityorEffectType:Units"/>
@@ -10290,11 +10327,10 @@
             <Cooldown TimeUse="1"/>
         </Cost>
         <Effect value="ValiantChargeSet"/>
-        <Flags index="Smart" value="1"/>
+        <Flags index="2" removed="1"/>
     </CAbilAugment>
     <CAbilEffectInstant id="DefiantScreech">
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <Effect index="0" value="DefiantScreech"/>
         <Flags index="AllowMovement" value="1"/>
         <Flags index="AutoCast" value="1"/>
         <Flags index="Transient" value="1"/>
@@ -10655,6 +10691,8 @@
         <CmdButtonArray index="Execute" DefaultButtonFace="NullImplosion"/>
         <CmdButtonArray index="Cancel" DefaultButtonFace="Cancel"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="12"/>
     </CAbilEffectTarget>
     <CAbilMorph id="AssaultMode2" parent="AssaultMode">
         <Name value="Abil/Name/AssaultMode2"/>
@@ -10959,7 +10997,7 @@
     </CAbilMorph>
     <CAbilEffectInstant id="ReinarPulse">
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <Effect index="0" value="ReinarPulseSearch"/>
+        <Effect index="0" value="ReinarPulseCastSet"/>
         <Flags index="AllowMovement" value="1"/>
         <Flags index="AutoCast" value="1"/>
         <Flags index="AutoCastOn" value="1"/>
@@ -11027,6 +11065,8 @@
         <AINotifyEffect value="BlindingCloudCP"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="BlindingCloud2"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="10"/>
     </CAbilEffectTarget>
     <CAbilRevive id="HeroRevivalProtoss">
         <EditorCategories value="AbilityorEffectType:Units,Race:Protoss"/>
@@ -12269,11 +12309,11 @@
             </SectionArray>
         </InfoArray>
     </CAbilMorph>
-    <CAbilEffectInstant id="ToTheShadows">
+    <CAbilEffectInstant id="ShadowShield">
         <AbilSetId value="Adaptive Camoflage"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <InfoTooltipPriority value="1"/>
-        <Effect index="0" value="ToTheShadowsApplyBuff"/>
+        <Effect index="0" value="ShadowShieldApplyBuff"/>
         <Flags index="Transient" value="1"/>
         <Cost>
             <Vital index="Energy" value="200"/>
@@ -12281,7 +12321,7 @@
             <Cooldown Link="Abil/Stimpack" TimeUse="30"/>
         </Cost>
         <AINotifyEffect value=""/>
-        <CmdButtonArray index="Execute" DefaultButtonFace="ToTheShadows">
+        <CmdButtonArray index="Execute" DefaultButtonFace="ShadowShield">
             <Flags index="ToSelection" value="1"/>
         </CmdButtonArray>
     </CAbilEffectInstant>
@@ -12381,6 +12421,8 @@
         <CastIntroTime index="0" value="0.5"/>
         <FinishTime index="0" value="0.5"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="300mmStrikeCannons"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="12"/>
     </CAbilEffectTarget>
     <CAbilEffectTarget id="PoisonSpike">
         <Alignment value="Negative"/>
@@ -12414,7 +12456,11 @@
         <AINotifyEffect value="EnergyNovaSearch2"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="EnergyNova2"/>
         <Flags index="AllowMovement" value="1"/>
+        <Flags index="AutoCast" value="1"/>
         <Flags index="Transient" value="1"/>
+        <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <AutoCastRange value="6"/>
+        <AutoCastValidatorArray value="TargetNearby6Range"/>
     </CAbilEffectInstant>
     <CAbilEffectTarget id="FiretheLaser" parent="DevastationTurret">
         <Name value="Abil/Name/FiretheLaser"/>
@@ -12602,6 +12648,7 @@
         <AutoCastFilters value="Visible;-"/>
         <AutoCastRange value="10"/>
         <AutoCastValidatorArray value="RiftShield"/>
+        <AutoCastValidatorArray value="RiftShieldBubbleInactive"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="RiftShield"/>
     </CAbilEffectInstant>
     <CAbilTransport id="LoadUnloadMilitarizedTransport" parent="BunkerTransport">
@@ -12774,6 +12821,7 @@
         <Marker Link="Abil/DutchPlaceTurret2"/>
         <AINotifyEffect value="DutchPlaceTurret2"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="DutchPlaceTurret2" Requirements="FlamingBetty"/>
+        <Placeholder value="FlamingBetty2"/>
         <PlaceUnit value="FlamingBetty2"/>
         <Range index="0" value="7"/>
         <AutoCastAcquireLevel value="Defensive"/>
@@ -12880,11 +12928,11 @@
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
         <Effect index="0" value="HGSplashSetAbilPrimalSlash2"/>
         <Flags index="AbortOnAllianceChange" value="0"/>
-        <Flags index="AutoCast" value="1"/>
+        <Flags index="AutoCast" value="0"/>
         <Cost>
             <Vital index="Energy" value="25"/>
             <Charge Link="Abil/PrimalSlash"/>
-            <Cooldown Link="Abil/PrimalSlash" TimeUse="0.5"/>
+            <Cooldown Link="Abil/PrimalSlash" TimeUse="3"/>
         </Cost>
         <Range value="6"/>
         <TrackingArc value="360"/>
@@ -13166,6 +13214,8 @@
         <CmdButtonArray index="Execute" DefaultButtonFace="PsionicOrbSelendis"/>
         <Flags index="AllowMovement" value="1"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="11"/>
     </CAbilEffectTarget>
     <CAbilEffectTarget id="VoidSurge">
         <AbilSetId value="Void Surge"/>
@@ -13177,13 +13227,9 @@
         <Cost>
             <Vital index="Energy" value="25"/>
             <Charge>
-                <CountMax value="8"/>
-                <CountStart value="1"/>
-                <CountUse value="1"/>
-                <TimeUse value="8"/>
                 <Flags index="RestoreAllChargesOnCooldown" value="1"/>
             </Charge>
-            <Cooldown Link="Blink"/>
+            <Cooldown Link="Blink" TimeUse="3"/>
         </Cost>
         <InterruptCost>
             <Charge Link="Abil/Blink"/>
@@ -13212,12 +13258,7 @@
         <Flags index="Transient" value="0"/>
         <Cost index="0">
             <Vital index="Energy" value="25"/>
-            <Charge>
-                <CountMax value="0"/>
-                <CountStart value="0"/>
-                <CountUse value="0"/>
-                <Link value="Abil/ZeratulBlink"/>
-                <TimeUse value="0"/>
+            <Charge Link="Abil/ZeratulBlink">
                 <Flags index="RestoreAllChargesOnCooldown" value="0"/>
             </Charge>
             <Cooldown Link="Abil/ZeratulBlink" TimeUse="3"/>
@@ -13627,7 +13668,7 @@
         <CmdButtonArray index="UnloadAll" DefaultButtonFace="BunkerUnloadAll">
             <Flags index="Hidden" value="0"/>
         </CmdButtonArray>
-        <UnloadPeriod value="0.35"/>
+        <UnloadPeriod value="0.5"/>
     </CAbilTransport>
     <CAbilWarpTrain id="WarpPrismTrain">
         <OrderArray index="0">
@@ -13903,6 +13944,8 @@
         <CmdButtonArray index="Execute" DefaultButtonFace="AncientForce"/>
         <CursorEffect value="AncientForceSearch"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="10"/>
     </CAbilEffectTarget>
     <CAbilMorph id="MorphToInfestedMarine">
         <OrderArray index="0">
@@ -14329,11 +14372,13 @@
             <Cooldown TimeUse="2"/>
         </Cost>
         <CmdButtonArray index="Execute" DefaultButtonFace="ConcussiveGrenade2"/>
-        <CastOutroTime index="0" value="0"/>
+        <CastOutroTime index="0" removed="1"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
         <CursorEffect index="0" value="ConcussiveGrenadeSearch"/>
         <Flags index="AutoCast" value="1"/>
+        <Flags index="Transient" value="1"/>
         <AutoCastRange value="7"/>
+        <Arc value="360"/>
     </CAbilEffectTarget>
     <CAbilEffectTarget id="HyperionYamatoSpecial2" parent="HyperionYamatoSpecial">
         <Name value="Abil/Name/HyperionYamatoSpecial2"/>
@@ -14510,6 +14555,7 @@
             <Flags index="External" value="1"/>
         </InfoArray>
         <Alert value="AmmoComplete"/>
+        <EffectArray index="Create" value="DroneMapUnit"/>
         <EffectArray index="Death" value="Suicide"/>
         <MaxCount value="2"/>
     </CAbilArmMagazine>
@@ -14681,7 +14727,6 @@
                 <Link value="RaynorPlasmaGun"/>
                 <Location value="Unit"/>
             </Charge>
-            <Cooldown TimeUse="0.5"/>
         </Cost>
         <TargetFilters index="0" value="-;Self,Player,Ally,Neutral,Missile,Dead,Invulnerable"/>
         <Range index="0" value="11"/>
@@ -15431,10 +15476,11 @@
     </CAbilEffectTarget>
     <CAbilEffectInstant id="GuardianShield2" parent="GuardianShield">
         <Name value="Abil/Name/GuardianShield2"/>
-        <Effect index="0" value="GuardianShieldPersistent2"/>
+        <Effect index="0" value="GuardianShieldSet2"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="GuardianShield4"/>
         <Flags index="AutoCast" value="1"/>
         <AutoCastAcquireLevel value="Defensive"/>
+        <AutoCastValidatorArray value="GuardianShieldBubbleInactive2"/>
         <AutoCastRange value="1"/>
     </CAbilEffectInstant>
     <CAbilEffectTarget id="HybridNemesisStream2" parent="FungalGrowth4">
@@ -15885,7 +15931,7 @@
             <Vital index="Energy" value="30"/>
             <Cooldown TimeUse="5"/>
         </Cost>
-        <TargetFilters index="0" value="Visible;Self,Player,Ally,Enemy,Heroic,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <TargetFilters index="0" value="Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
         <FinishTime index="0" value="0.2"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="MindBlast3"/>
         <CursorEffect index="0" value="MindBlastSearch3"/>
@@ -15940,6 +15986,8 @@
         <FinishTime index="0" value="1"/>
         <CursorEffect index="0" value="BarrageSearchArea2"/>
         <AutoCastFilters value="Visible;Self,Player,Ally,Neutral,User1,Missile,Stasis,Dead,Hidden,Invulnerable,Powerup,PowerupOrItem"/>
+        <Flags index="AutoCast" value="1"/>
+        <AutoCastRange value="12"/>
     </CAbilEffectTarget>
     <CAbilEffectTarget id="OdinNuclearStrike2" parent="OdinNuclearStrike">
         <Name value="Abil/Name/OdinNuclearStrike2"/>
@@ -16092,6 +16140,7 @@
         <Name value="Abil/Name/Repair2"/>
         <Effect index="0" value="RepairCP"/>
         <Flags index="AutoCastOn" value="0"/>
+        <Flags index="Transient" value="1"/>
         <AutoCastFilters value="Visible;Enemy"/>
         <CmdButtonArray index="Execute" DefaultButtonFace="Repair2"/>
         <TargetFilters index="0" value="Visible;Self,Neutral,Enemy,RawResource,HarvestableResource,Missile,Item,Stasis,UnderConstruction,Dead,Hidden"/>
@@ -16952,65 +17001,163 @@
     </CAbilQueue>
     <CAbilResearch id="HeroGrid">
         <EditorCategories value="Race:Terran,AbilityorEffectType:Structures"/>
-        <InfoArray index="Research1" Upgrade="HeroGridWeaponSplash" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE1" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research1" Upgrade="HeroGridWeaponSplash">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE1"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridWeaponSplash" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research2" Upgrade="HeroGridAbilitySplash" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE2" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research2" Upgrade="HeroGridAbilitySplash">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE2"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridAbilitySplash" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research3" Upgrade="HeroGridCooldown" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE3" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research3" Upgrade="HeroGridCooldown">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE3"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridCooldown" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research4" Upgrade="HeroGridBuffDuration" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE4" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research4" Upgrade="HeroGridBuffDuration">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE4"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridBuffDuration" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research5" Upgrade="HeroGridInfantry" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE5" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research5" Upgrade="HeroGridInfantry">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE5"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridInfantry" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research6" Upgrade="HeroGridMechanical" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE6" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research6" Upgrade="HeroGridMechanical">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE6"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridMechanical" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research7" Upgrade="HeroGridAir" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE7" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research7" Upgrade="HeroGridAir">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE7"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridAir" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research8" Upgrade="HeroGridHero" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE8" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research8" Upgrade="HeroGridHero">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE8"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridHero" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research9" Upgrade="HeroGridRegeneration" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE9" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research9" Upgrade="HeroGridRegeneration">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE9"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridRegeneration" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research10" Upgrade="HeroGridEnergy" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE10" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research10" Upgrade="HeroGridEnergy">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE10"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridEnergy" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research11" Upgrade="HeroGridMovement" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE11" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research11" Upgrade="HeroGridMovement">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE11"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridMovement" Requirements="HeroGridOpen"/>
         </InfoArray>
-        <InfoArray index="Research12" Upgrade="HeroGridExperience" Time="0">
-            <Resource index="Minerals" value="0"/>
-            <Charge Link="Abil/HeroGridE12" CountMax="3" CountStart="3" CountUse="1" Location="Player"/>
+        <InfoArray index="Research12" Upgrade="HeroGridExperience">
+            <Charge>
+                <CountMax value="3"/>
+                <CountStart value="3"/>
+                <CountUse value="1"/>
+                <Link value="Abil/HeroGridE12"/>
+                <Location value="Player"/>
+            </Charge>
             <Button DefaultButtonFace="HeroGridExperience" Requirements="HeroGridOpen"/>
         </InfoArray>
     </CAbilResearch>
+    <CAbilEffectTarget id="Rejuvenation2" parent="Transfusion">
+        <Name value="Abil/Name/Rejuvenation2"/>
+        <Effect index="0" value="TransfusionChain32"/>
+        <Flags index="AutoCast" value="1"/>
+        <Flags index="AutoCastOn" value="1"/>
+        <Cost index="0">
+            <Vital index="Energy" value="0"/>
+            <Cooldown TimeUse="12"/>
+        </Cost>
+        <TargetFilters index="0" value="Biological,Visible;Neutral,Enemy,Missile,UnderConstruction,Dead,Hidden,Invulnerable"/>
+        <Range index="0" value="10"/>
+        <AutoCastAcquireLevel value="Defensive"/>
+        <AutoCastFilters value="Biological,Visible;Neutral,Enemy"/>
+        <CastIntroTime index="0" value="0"/>
+        <FinishTime index="0" value="0"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="Transfusion22"/>
+        <Arc value="360"/>
+        <AutoCastRange value="10"/>
+        <AutoCastValidatorArray value="Life70"/>
+    </CAbilEffectTarget>
+    <CAbilEffectInstant id="DroneDefense">
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Effect index="0" value="DroneDefenseCreate"/>
+        <Flags index="AllowMovement" value="1"/>
+        <Flags index="AutoCast" value="1"/>
+        <Flags index="AutoCastOn" value="1"/>
+        <Flags index="Transient" value="1"/>
+        <Cost>
+            <Cooldown Location="Unit" TimeUse="2"/>
+        </Cost>
+        <TargetFilters value="-;Ally,Neutral,Missile"/>
+        <Arc value="360"/>
+        <AutoCastValidatorArray value="TargetNearby8Range"/>
+        <AutoCastFilters value="Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+        <AutoCastRange value="8"/>
+        <AINotifyEffect value="DroneDefenseCreate"/>
+        <CmdButtonArray index="Execute" DefaultButtonFace="DroneDefense" Requirements="Difficulty4"/>
+    </CAbilEffectInstant>
 </Catalog>

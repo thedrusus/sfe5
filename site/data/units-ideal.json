@@ -11,10 +11,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 56287,
+  "dps": 100964,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "UMarine": {
@@ -29,7 +32,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 68647,
+  "dps": 118493,
   "inert": [
    1,
    4
@@ -50,7 +53,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 73582,
+  "dps": 80647,
   "inert": [
    1,
    4
@@ -65,16 +68,19 @@
    "Impact",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
-   "Spellbound",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 301868,
+  "dps": 367604,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   5
   ]
  },
  "UReaper": {
@@ -89,7 +95,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 59623,
+  "dps": 110681,
   "inert": [
    1,
    4
@@ -107,10 +113,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 50813,
+  "dps": 88587,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "UHERC": {
@@ -125,7 +134,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 99232,
+  "dps": 171537,
   "inert": [
    1,
    4
@@ -143,7 +152,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 217790,
+  "dps": 404925,
   "inert": [
    1
   ]
@@ -160,7 +169,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 197927,
+  "dps": 544542,
   "inert": [
    1
   ]
@@ -168,7 +177,7 @@
  "UGoliath": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -177,7 +186,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 119213,
+  "dps": 187635,
   "inert": [
    1,
    4
@@ -198,7 +207,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 68343,
+  "dps": 125716,
   "form": "UHellbat",
   "inert": [
    1,
@@ -217,14 +226,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 88733,
+  "dps": 119877,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   5,
-   7
   ]
  },
  "UWidowMine": {
@@ -239,7 +244,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 67377,
+  "dps": 151721,
   "form": "UWidowMineBurrowed",
   "inert": [
    1,
@@ -258,10 +263,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 86623,
+  "dps": 126445,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "UPredator": {
@@ -272,14 +280,17 @@
    "QuantumField",
    "Sharpshooter",
    "Bulwark",
-   "Marksman",
+   "Spellbound",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 113915,
+  "dps": 231261,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   7
   ]
  },
  "USentryBot": {
@@ -294,13 +305,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 70079,
+  "dps": 119144,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   2
   ]
  },
  "Cyclone2": {
@@ -315,13 +323,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 80492,
+  "dps": 248368,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   2
   ]
  },
  "USiegeTank": {
@@ -336,7 +341,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 168902,
+  "dps": 394665,
   "form": "USiegeTankSieged",
   "inert": [
    1,
@@ -355,7 +360,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 199523,
+  "dps": 288658,
   "inert": [
    4
   ]
@@ -372,7 +377,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 85529,
+  "dps": 137178,
   "inert": [
    1,
    4
@@ -415,13 +420,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 74838,
+  "dps": 118971,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   2
   ]
  },
  "UWraith": {
@@ -436,7 +438,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 83819,
+  "dps": 128243,
   "inert": [
    1,
    4
@@ -477,15 +479,18 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 199074,
+  "dps": 77206,
   "inert": [
    1
+  ],
+  "thin": [
+   7
   ]
  },
  "UBanshee": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -494,7 +499,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 96073,
+  "dps": 148133,
   "inert": [
    1,
    4
@@ -512,7 +517,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 177548,
+  "dps": 334954,
   "inert": [
    1
   ]
@@ -529,7 +534,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 178419,
+  "dps": 333456,
   "form": "ULiberatorAG",
   "inert": [
    1,
@@ -548,7 +553,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 328139,
+  "dps": 355704,
   "inert": [
    1
   ]
@@ -565,10 +570,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 55709,
+  "dps": 100828,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "UZealot": {
@@ -583,7 +591,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 66231,
+  "dps": 103050,
   "inert": [
    1,
    4
@@ -592,7 +600,7 @@
  "UStalker": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -601,7 +609,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 69317,
+  "dps": 117797,
   "inert": [
    1,
    4
@@ -622,13 +630,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 64512,
+  "dps": 100873,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   2
   ]
  },
  "UAdept": {
@@ -643,30 +648,30 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 327331,
+  "dps": 484341,
   "inert": [
    4
-  ],
-  "thin": [
-   2,
-   6
   ]
  },
  "UHighTemplar": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
-   "MentalPower",
-   "Wizard",
+   "QuantumField",
+   "Sharpshooter",
    "Bulwark",
-   "Spellbound",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 114618,
+  "dps": 119221,
   "inert": [
    1
+  ],
+  "thin": [
+   2,
+   4
   ]
  },
  "UDarkTemplar": {
@@ -681,7 +686,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 134756,
+  "dps": 497442,
   "inert": [
    1,
    4
@@ -699,13 +704,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 83426,
+  "dps": 126424,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   2
   ]
  },
  "CannonWalker": {
@@ -720,7 +722,8 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 84108,
+  "dps": 151450,
+  "form": "LazyCannon",
   "inert": [
    1,
    4
@@ -738,7 +741,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 86886,
+  "dps": 149751,
   "inert": [
    1,
    4
@@ -756,7 +759,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 96517,
+  "dps": 169136,
   "inert": [
    1,
    4
@@ -777,7 +780,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 92079,
+  "dps": 133834,
   "inert": [
    1,
    4
@@ -795,7 +798,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 101288,
+  "dps": 132348,
   "inert": [
    1,
    4
@@ -813,7 +816,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 114334,
+  "dps": 164323,
   "inert": [
    1,
    4
@@ -831,7 +834,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 148119,
+  "dps": 267114,
   "inert": [
    1
   ]
@@ -848,7 +851,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 77031,
+  "dps": 124789,
   "inert": [
    1,
    4
@@ -879,7 +882,7 @@
  "UPhoenix": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -888,7 +891,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 72707,
+  "dps": 117961,
   "inert": [
    1,
    4
@@ -909,13 +912,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 79529,
+  "dps": 127973,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   2
   ]
  },
  "UWarpPrism": {
@@ -953,7 +953,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 82428,
+  "dps": 128134,
   "inert": [
    1,
    4
@@ -971,10 +971,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 90915,
+  "dps": 96351,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "UArbiter": {
@@ -989,7 +992,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 95038,
+  "dps": 157439,
   "inert": [
    1,
    4
@@ -1007,7 +1010,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 94191,
+  "dps": 183640,
   "inert": [
    1,
    4
@@ -1025,7 +1028,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 118845,
+  "dps": 163258,
   "inert": [
    1,
    4
@@ -1043,7 +1046,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 253614,
+  "dps": 231639,
   "inert": [
    1,
    4,
@@ -1062,10 +1065,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 56287,
+  "dps": 100964,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "UZergling": {
@@ -1080,7 +1086,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 136454,
+  "dps": 198153,
   "inert": [
    1,
    4
@@ -1098,7 +1104,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 9385,
+  "dps": 10383,
   "inert": [
    1,
    4
@@ -1107,7 +1113,7 @@
  "USwarmQueen": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -1116,7 +1122,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 59200,
+  "dps": 98249,
   "inert": [
    1,
    4
@@ -1128,16 +1134,16 @@
  "URoach": {
   "buffs": [
    "Exoskeleton",
-   "AncientValor",
+   "Impact",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
-   "Spellbound",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 241056,
+  "dps": 239290,
   "inert": [
    1,
    4
@@ -1155,7 +1161,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 114467,
+  "dps": 328130,
   "inert": [
    1
   ]
@@ -1172,7 +1178,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 82709,
+  "dps": 151693,
   "form": "ULurkerBurrow",
   "inert": [
    1,
@@ -1184,14 +1190,14 @@
    "Exoskeleton",
    "Impact",
    "HardenedAmmunition",
-   "QuantumField",
+   "MentalPower",
    "Wizard",
    "Bulwark",
    "Spellbound",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 158151,
+  "dps": 289440,
   "inert": [
    1
   ]
@@ -1208,7 +1214,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 241271,
+  "dps": 261539,
   "inert": [
    1
   ]
@@ -1225,12 +1231,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 582008,
+  "dps": 533157,
   "inert": [
    1
-  ],
-  "thin": [
-   6
   ]
  },
  "USwarmHost": {
@@ -1241,11 +1244,11 @@
    "QuantumField",
    "TimeLord",
    "Bulwark",
-   "Marksman",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 253565,
+  "dps": 461397,
   "form": "USwarmHostBurrowed",
   "inert": [
    4
@@ -1266,7 +1269,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 78425,
+  "dps": 122526,
   "inert": [
    1,
    4
@@ -1287,7 +1290,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 169113,
+  "dps": 221438,
   "inert": [
    1,
    4
@@ -1305,16 +1308,19 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 77363,
+  "dps": 115981,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "UUltralisk": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -1323,7 +1329,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 86021,
+  "dps": 127103,
   "inert": [
    1,
    4
@@ -1366,7 +1372,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 96622,
+  "dps": 152150,
   "inert": [
    1,
    4
@@ -1384,7 +1390,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 86243,
+  "dps": 130610,
   "inert": [
    1,
    4
@@ -1416,7 +1422,7 @@
  "UCorruptor": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -1425,7 +1431,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 85305,
+  "dps": 127358,
   "inert": [
    1,
    4
@@ -1446,7 +1452,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 89572,
+  "dps": 96021,
   "inert": [
    1,
    4
@@ -1464,12 +1470,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 332044,
+  "dps": 253404,
   "inert": [
    1
-  ],
-  "thin": [
-   7
   ]
  },
  "UBroodLord": {
@@ -1484,13 +1487,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 255229,
+  "dps": 274087,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   6
   ]
  },
  "Fenrir2": {
@@ -1505,12 +1505,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 86118,
+  "dps": 160640,
   "inert": [
-   1,
-   4
+   1
   ],
   "thin": [
+   4,
    5
   ]
  },
@@ -1526,13 +1526,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 344889,
+  "dps": 412123,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   6
   ]
  },
  "Odin2": {
@@ -1547,7 +1544,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 118605,
+  "dps": 154926,
   "inert": [
    1,
    4
@@ -1565,7 +1562,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 177262
+  "dps": 435455
  },
  "Loki2": {
   "buffs": [
@@ -1579,7 +1576,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 149965,
+  "dps": 354885,
   "inert": [
    1
   ]
@@ -1596,7 +1593,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 144625,
+  "dps": 207074,
   "inert": [
    1
   ]
@@ -1613,15 +1610,18 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 101355,
+  "dps": 204452,
   "inert": [
    1
+  ],
+  "thin": [
+   2
   ]
  },
  "Nullifier": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -1630,14 +1630,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 355061,
+  "dps": 568104,
   "inert": [
    1,
    4
   ],
   "thin": [
-   2,
-   6
+   2
   ]
  },
  "SentinelHero": {
@@ -1652,7 +1651,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 118554,
+  "dps": 198357,
   "inert": [
    1
   ]
@@ -1669,9 +1668,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 241167,
+  "dps": 244649,
   "inert": [
    1
+  ],
+  "thin": [
+   4
   ]
  },
  "Jupiter": {
@@ -1686,7 +1688,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 126822,
+  "dps": 337085,
   "inert": [
    1
   ],
@@ -1699,19 +1701,19 @@
    "Exoskeleton",
    "Impact",
    "HardenedAmmunition",
-   "QuantumField",
-   "Sharpshooter",
+   "MentalPower",
+   "Wizard",
    "Bulwark",
-   "Marksman",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 179963,
+  "dps": 212631,
   "inert": [
    1
   ],
   "thin": [
-   5
+   2
   ]
  },
  "Selendis2": {
@@ -1721,16 +1723,12 @@
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
-   "Defiance",
+   "Bulwark",
    "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 225914,
-  "inert": [
-   4,
-   6
-  ]
+  "dps": 204359
  },
  "Mohandar2": {
   "buffs": [
@@ -1744,9 +1742,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 117093,
+  "dps": 265858,
   "inert": [
    1
+  ],
+  "thin": [
+   4
   ]
  },
  "Urun2": {
@@ -1761,7 +1762,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 146619,
+  "dps": 168647,
   "inert": [
    1
   ]
@@ -1769,19 +1770,18 @@
  "Ophiotaurus": {
   "buffs": [
    "Hyperactivity",
-   "AncientValor",
+   "Impact",
    "HardenedAmmunition",
    "MentalPower",
-   "TimeLord",
+   "Sharpshooter",
    "Bulwark",
    "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 239459,
+  "dps": 201777,
   "thin": [
-   2,
-   7
+   5
   ]
  },
  "UZagara": {
@@ -1796,12 +1796,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 257449,
+  "dps": 256922,
   "inert": [
    4
-  ],
-  "thin": [
-   6
   ]
  },
  "Corpser2": {
@@ -1816,13 +1813,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 497588,
+  "dps": 439751,
   "inert": [
    1
-  ],
-  "thin": [
-   2,
-   6
   ]
  },
  "Kerrigan2": {
@@ -1837,9 +1830,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 90288,
+  "dps": 114491,
   "inert": [
    1
+  ],
+  "thin": [
+   2
   ]
  },
  "Spotter": {
@@ -1848,16 +1844,15 @@
    "Impact",
    "HardenedAmmunition",
    "QuantumField",
-   "Sharpshooter",
+   "Wizard",
    "Bulwark",
-   "Marksman",
+   "Spellbound",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 293995,
+  "dps": 236942,
   "thin": [
-   1,
-   6
+   1
   ]
  },
  "Leviathan2": {
@@ -1872,12 +1867,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 342667,
+  "dps": 215704,
   "inert": [
    1
-  ],
-  "thin": [
-   6
   ]
  },
  "Apocalisk": {
@@ -1892,7 +1884,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 96629,
+  "dps": 139699,
   "inert": [
    1,
    4
@@ -1910,9 +1902,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 204634,
+  "dps": 68087,
   "inert": [
    1
+  ],
+  "thin": [
+   7
   ]
  },
  "UTaurenSpaceMarine": {
@@ -1927,33 +1922,29 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 296772,
+  "dps": 454787,
   "inert": [
    1
-  ],
-  "thin": [
-   6
   ]
  },
  "TychusFindlay": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "MentalPower",
-   "Sharpshooter",
+   "Wizard",
    "Bulwark",
    "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 191087,
+  "dps": 249419,
   "inert": [
    1
   ],
   "thin": [
-   3,
-   6
+   2
   ]
  },
  "ARES": {
@@ -1968,7 +1959,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 2648699,
+  "dps": 246591,
   "inert": [
    1
   ]
@@ -1976,16 +1967,16 @@
  "T280SCV": {
   "buffs": [
    "Hyperactivity",
-   "AncientValor",
+   "Impact",
    "HardenedAmmunition",
    "QuantumField",
    "TimeLord",
    "Defiance",
-   "Spirited",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 163566,
+  "dps": 1013554,
   "inert": [
    4,
    6
@@ -2003,12 +1994,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 217223,
+  "dps": 950227,
   "inert": [
    1
-  ],
-  "thin": [
-   7
   ]
  },
  "AegisGuard": {
@@ -2023,9 +2011,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 159512,
+  "dps": 193125,
   "inert": [
    1
+  ],
+  "thin": [
+   5
   ]
  },
  "Blackhammer": {
@@ -2033,20 +2024,16 @@
    "Exoskeleton",
    "AncientValor",
    "HardenedAmmunition",
-   "MentalPower",
+   "QuantumField",
    "Wizard",
    "Bulwark",
-   "Spellbound",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 203882,
+  "dps": 180590,
   "inert": [
    1
-  ],
-  "thin": [
-   6,
-   7
   ]
  },
  "DeathHead": {
@@ -2061,13 +2048,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 359318,
+  "dps": 452254,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   6
   ]
  },
  "RorySwann": {
@@ -2082,7 +2066,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 503217,
+  "dps": 473496,
   "inert": [
    1,
    4
@@ -2103,7 +2087,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 167369,
+  "dps": 360106,
   "inert": [
    1
   ]
@@ -2111,7 +2095,7 @@
  "UGabrielTosh": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Wizard",
@@ -2120,9 +2104,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 260948,
+  "dps": 316414,
   "inert": [
    1
+  ],
+  "thin": [
+   7
   ]
  },
  "EgonStetmann": {
@@ -2137,7 +2124,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 155738,
+  "dps": 176572,
   "inert": [
    1
   ]
@@ -2154,7 +2141,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 213627,
+  "dps": 416828,
   "inert": [
    1
   ]
@@ -2171,13 +2158,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 166370,
+  "dps": 89079,
   "inert": [
    1,
    4
-  ],
-  "thin": [
-   6
   ]
  },
  "Cerberus": {
@@ -2192,11 +2176,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 214403,
-  "inert": [
-   4
-  ],
+  "dps": 332971,
   "thin": [
+   2,
+   4,
    6
   ]
  },
@@ -2204,23 +2187,26 @@
   "buffs": [
    "Exoskeleton",
    "AncientValor",
-   "HardenedAmmunition",
+   "Evasion",
    "QuantumField",
-   "Wizard",
+   "Warrior",
    "Defiance",
    "Spellbound",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 220113,
+  "dps": 624991,
   "inert": [
    1
+  ],
+  "thin": [
+   5
   ]
  },
  "UArtanis": {
   "buffs": [
-   "Exoskeleton",
-   "Impact",
+   "Hyperactivity",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -2229,9 +2215,8 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 81822,
+  "dps": 227076,
   "inert": [
-   1,
    4
   ],
   "thin": [
@@ -2250,10 +2235,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 56468,
+  "dps": 152210,
   "inert": [
-   1,
-   4
+   1
   ]
  },
  "Revenant": {
@@ -2262,13 +2246,13 @@
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Sharpshooter",
+   "Wizard",
    "Bulwark",
-   "Marksman",
+   "Spellbound",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 88845,
+  "dps": 208096,
   "inert": [
    1
   ],
@@ -2289,27 +2273,23 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 217613
+  "dps": 318229
  },
  "EBorpProbe": {
   "buffs": [
-   "Exoskeleton",
+   "Hyperactivity",
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Sharpshooter",
+   "TimeLord",
    "Bulwark",
-   "Marksman",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 48936,
+  "dps": 272999,
   "inert": [
-   1,
    4
-  ],
-  "thin": [
-   2
   ]
  },
  "Karax": {
@@ -2324,15 +2304,14 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 553543,
+  "dps": 557901,
   "thin": [
-   2,
-   6
+   2
   ]
  },
  "ULancer": {
   "buffs": [
-   "Hyperactivity",
+   "Exoskeleton",
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
@@ -2342,9 +2321,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 299229,
-  "thin": [
+  "dps": 221073,
+  "inert": [
    1
+  ],
+  "thin": [
+   2
   ]
  },
  "UShadowWalker": {
@@ -2353,19 +2335,15 @@
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
-   "Spellbound",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 109017,
+  "dps": 467298,
   "inert": [
    1
-  ],
-  "thin": [
-   2,
-   7
   ]
  },
  "Alarak": {
@@ -2374,13 +2352,16 @@
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "TimeLord",
+   "Wizard",
    "Bulwark",
    "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 369033
+  "dps": 743713,
+  "thin": [
+   7
+  ]
  },
  "HybridDominator2": {
   "buffs": [
@@ -2394,86 +2375,80 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 119178,
+  "dps": 116955,
   "inert": [
    1
   ]
  },
  "Karass2": {
   "buffs": [
-   "Hyperactivity",
+   "Exoskeleton",
    "Impact",
    "HardenedAmmunition",
-   "MentalPower",
+   "QuantumField",
    "Wizard",
    "Bulwark",
-   "Spellbound",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 90325,
-  "thin": [
+  "dps": 127304,
+  "inert": [
    1
   ]
  },
  "UTassadar": {
   "buffs": [
-   "Exoskeleton",
+   "Hyperactivity",
    "Impact",
    "HardenedAmmunition",
    "QuantumField",
    "Wizard",
    "Bulwark",
-   "Spellbound",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 93712,
-  "inert": [
-   1
+  "dps": 153514,
+  "thin": [
+   2
   ]
  },
  "Zeratul2": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
    "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 196615,
+  "dps": 461666,
   "inert": [
    1
-  ],
-  "thin": [
-   3,
-   5,
-   6
   ]
  },
  "UAlexeiStukov": {
   "buffs": [
    "Hyperactivity",
-   "AncientValor",
+   "Impact",
    "HardenedAmmunition",
    "QuantumField",
-   "TimeLord",
+   "Sharpshooter",
    "Bulwark",
    "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 562805,
+  "dps": 365550,
   "inert": [
    4
   ],
   "thin": [
-   2,
-   6
+   5
   ]
  },
  "HybridDecimator": {
@@ -2488,7 +2463,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 140791,
+  "dps": 289095,
   "inert": [
    1,
    4
@@ -2506,12 +2481,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 181637,
+  "dps": 395052,
   "inert": [
    1
   ],
   "thin": [
-   5
+   7
   ]
  },
  "Torrasque": {
@@ -2526,7 +2501,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 236626,
+  "dps": 290898,
   "inert": [
    1
   ]
@@ -2539,16 +2514,15 @@
    "QuantumField",
    "TimeLord",
    "Bulwark",
-   "Marksman",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 160182,
+  "dps": 235511,
   "inert": [
    4
   ],
   "thin": [
-   2,
    6,
    7
   ]
@@ -2565,7 +2539,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 275355,
+  "dps": 384952,
   "form": "LurkerHeroBurrow",
   "inert": [
    1
@@ -2574,7 +2548,7 @@
  "Nyami": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -2583,9 +2557,12 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 181964,
+  "dps": 660745,
   "inert": [
    1
+  ],
+  "thin": [
+   2
   ]
  },
  "Deimos": {
@@ -2600,7 +2577,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 127898,
+  "dps": 171141,
   "inert": [
    1
   ]
@@ -2611,13 +2588,13 @@
    "Impact",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
-   "Spellbound",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 553853,
+  "dps": 119071,
   "inert": [
    1
   ]
@@ -2628,13 +2605,13 @@
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
-   "Spellbound",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 142850,
+  "dps": 212109,
   "inert": [
    1
   ]
@@ -2651,12 +2628,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 312865,
+  "dps": 364930,
   "inert": [
    4
-  ],
-  "thin": [
-   6
   ]
  },
  "UDehaka": {
@@ -2671,7 +2645,10 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 271312
+  "dps": 302483,
+  "thin": [
+   5
+  ]
  },
  "AlexJones": {
   "buffs": [
@@ -2679,18 +2656,15 @@
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
    "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 1802261,
+  "dps": 812021,
   "inert": [
    1
-  ],
-  "thin": [
-   7
   ]
  },
  "BarackObama": {
@@ -2705,7 +2679,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 618542,
+  "dps": 1461679,
   "inert": [
    1
   ]
@@ -2722,29 +2696,29 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 1868154,
+  "dps": 4239477,
   "inert": [
    1
+  ],
+  "thin": [
+   4
   ]
  },
  "DrEvil": {
   "buffs": [
-   "Exoskeleton",
+   "Hyperactivity",
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Sharpshooter",
+   "TimeLord",
    "Bulwark",
    "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 832946,
-  "inert": [
-   1
-  ],
+  "dps": 644795,
   "thin": [
-   6
+   7
   ]
  },
  "DoomSlayer": {
@@ -2752,17 +2726,16 @@
    "Exoskeleton",
    "AncientValor",
    "HardenedAmmunition",
-   "QuantumField",
-   "Sharpshooter",
+   "MentalPower",
+   "Wizard",
    "Bulwark",
-   "Marksman",
+   "Spirited",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 228778,
+  "dps": 8897016,
   "inert": [
-   1,
-   4
+   1
   ]
  },
  "DonaldTrump": {
@@ -2777,7 +2750,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 2482228,
+  "dps": 5814459,
   "inert": [
    1
   ],
@@ -2797,7 +2770,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 143093,
+  "dps": 159465,
   "inert": [
    1,
    4
@@ -2815,7 +2788,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 66141,
+  "dps": 73709,
   "inert": [
    1,
    4
@@ -2836,7 +2809,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 52362,
+  "dps": 59581,
   "inert": [
    1,
    4
@@ -2857,7 +2830,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 42566,
+  "dps": 47578,
   "inert": [
    1,
    4
@@ -2878,7 +2851,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 41663,
+  "dps": 45542,
   "form": "LabTurretUp2",
   "inert": [
    1,
@@ -2897,7 +2870,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 67588,
+  "dps": 73645,
   "inert": [
    1
   ]
@@ -2914,10 +2887,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 66142,
+  "dps": 77449,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "ReinforcedWall": {
@@ -2955,10 +2931,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 49983,
+  "dps": 55702,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "PsiDisruptor2": {
@@ -3042,10 +3021,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 269492,
+  "dps": 300304,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "EinsteinRosenBridgeUnit": {
@@ -3106,7 +3088,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 47593,
+  "dps": 53038,
   "inert": [
    1,
    4
@@ -3127,7 +3109,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 28109,
+  "dps": 31420,
   "inert": [
    1,
    4
@@ -3237,7 +3219,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 246392,
+  "dps": 275776,
   "inert": [
    1,
    4
@@ -3255,7 +3237,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 48347,
+  "dps": 53878,
   "inert": [
    1,
    4
@@ -3296,10 +3278,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 260746,
+  "dps": 290560,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "PrismaticShrine": {
@@ -3314,10 +3299,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 74891,
+  "dps": 83458,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "RecallStation": {
@@ -3355,7 +3343,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 62058,
+  "dps": 69158,
   "inert": [
    1,
    4
@@ -3373,7 +3361,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 65591,
+  "dps": 73094,
   "inert": [
    1,
    4
@@ -3385,7 +3373,7 @@
  "UVirophage": {
   "buffs": [
    "Exoskeleton",
-   "AncientValor",
+   "Impact",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -3394,7 +3382,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 54567,
+  "dps": 56855,
   "inert": [
    1,
    4
@@ -3406,7 +3394,7 @@
  "SporeCannon2": {
   "buffs": [
    "Exoskeleton",
-   "AncientValor",
+   "Impact",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -3415,10 +3403,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 44094,
+  "dps": 18453,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "RegenerativeNest": {
@@ -3456,10 +3447,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 42165,
+  "dps": 88660,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "SteroidalMass": {
@@ -3497,10 +3491,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 321276,
+  "dps": 358035,
   "inert": [
    1,
    4
+  ],
+  "thin": [
+   2
   ]
  },
  "RemoteNydusNetwork": {
@@ -3529,7 +3526,7 @@
  "Chaindog": {
   "buffs": [
    "Exoskeleton",
-   "Impact",
+   "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
    "Sharpshooter",
@@ -3538,14 +3535,13 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 102588,
+  "dps": 253223,
   "inert": [
    1,
    4
   ],
   "thin": [
-   2,
-   5
+   2
   ]
  },
  "MurlocMarine2": {
@@ -3560,7 +3556,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 179881,
+  "dps": 195120,
   "inert": [
    1,
    4
@@ -3581,12 +3577,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 175962,
+  "dps": 337164,
   "inert": [
    1
-  ],
-  "thin": [
-   2
   ]
  },
  "DiabloLordofTerror": {
@@ -3601,7 +3594,7 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 394009,
+  "dps": 550248,
   "inert": [
    1
   ]
@@ -3612,15 +3605,18 @@
    "AncientValor",
    "HardenedAmmunition",
    "QuantumField",
-   "Wizard",
+   "Sharpshooter",
    "Bulwark",
-   "Spellbound",
+   "Marksman",
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 396710,
+  "dps": 484160,
   "inert": [
    1
+  ],
+  "thin": [
+   7
   ]
  },
  "AssemblertheFoundrysWarden2": {
@@ -3635,12 +3631,9 @@
    "Ace",
    "PowerOfDemiurge"
   ],
-  "dps": 160952,
+  "dps": 255081,
   "inert": [
    1
-  ],
-  "thin": [
-   5
   ]
  }
 }

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Catalog>
     <CRequirementConst id="14"/>
     <CRequirementConst id="152">
@@ -412,9 +412,10 @@
         <OperandArray value="NotCountUnitMikeTysonTotal"/>
         <OperandArray value="CountUpgradeMikeTysonQueuedOrBetter"/>
     </CRequirementAnd>
-    <CRequirementAnd id="AndTechTreeCheatCountUpgradeHardCompleteOnlyLT1422339649CountUnitMaar22CompleteOnly16">
+    <CRequirementAnd id="AndTechTreeCheatCountUpgradeDifficulty3CompleteOnlyLT1422339649CountUnitMaar22CompleteOnly16">
         <Flags index="TechTreeCheat" value="1"/>
-        <OperandArray value="CountUpgradeHardCompleteOnly"/>
+        <Tooltip value="RequirementNode/Tooltip/##id##"/>
+        <OperandArray value="OrCountUpgradeDifficulty3Through6"/>
         <OperandArray value="LT1422339649CountUnitMaar22CompleteOnly16"/>
     </CRequirementAnd>
     <CRequirementCountBehavior id="CountBehaviorAceCompleteOnlyAtUnit2700645960TechTreeCheat">
@@ -1245,6 +1246,14 @@
     <CRequirementCountUpgrade id="CountUpgradeDestroyerBlastQueuedOrBetterTechTreeCheat">
         <Count Link="DestroyerBlast" State="QueuedOrBetter"/>
     </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDifficulty3CompleteOnly">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Tooltip value="RequirementNode/Tooltip/##id##"/>
+        <Count Link="Difficulty3" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDifficulty3CompleteOnly2628105920TechTreeCheat">
+        <Count Link="Difficulty3" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
     <CRequirementCountUpgrade id="CountUpgradeDirectedKineticPlasmaCompleteOnly3458140091TechTreeCheat">
         <Count Link="DirectedKineticPlasma" State="CompleteOnly"/>
     </CRequirementCountUpgrade>
@@ -1361,13 +1370,6 @@
     </CRequirementCountUpgrade>
     <CRequirementCountUpgrade id="CountUpgradeHardArmorQueuedOrBetterTechTreeCheat">
         <Count Link="HardArmor" State="QueuedOrBetter"/>
-    </CRequirementCountUpgrade>
-    <CRequirementCountUpgrade id="CountUpgradeHardCompleteOnly">
-        <Flags index="TechTreeCheat" value="0"/>
-        <Count Link="Hard" State="CompleteOnly"/>
-    </CRequirementCountUpgrade>
-    <CRequirementCountUpgrade id="CountUpgradeHardCompleteOnly2628105920TechTreeCheat">
-        <Count Link="Hard" State="CompleteOnly"/>
     </CRequirementCountUpgrade>
     <CRequirementCountUpgrade id="CountUpgradeHiSecAutoTracking2CompleteOnly448346623TechTreeCheat">
         <Count Link="HiSecAutoTracking2" State="CompleteOnly"/>
@@ -4400,4 +4402,78 @@
     <CRequirementCountUpgrade id="HeroGridCountExperience">
         <Count Link="HeroGridExperience" State="QueuedOrBetter"/>
     </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDifficulty2QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="Difficulty2" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDifficulty4QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="Difficulty4" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDifficulty5QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="Difficulty5" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDifficulty3QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="Difficulty3" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="CountUpgradeDifficulty6QueuedOrBetter">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="Difficulty6" State="QueuedOrBetter"/>
+    </CRequirementCountUpgrade>
+    <CRequirementNot id="NotCountUpgradeDifficulty6QueuedOrBetter">
+        <OperandArray index="0" value="CountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirementNot>
+    <CRequirementOr id="OrCountUpgradeDifficulty2Through6">
+        <OperandArray value="CountUpgradeDifficulty2QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty3QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty4QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty5QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirementOr>
+    <CRequirementOr id="OrCountUpgradeDifficulty3Through6">
+        <OperandArray value="CountUpgradeDifficulty3QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty4QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty5QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirementOr>
+    <CRequirementOr id="OrCountUpgradeDifficulty4Through6">
+        <OperandArray value="CountUpgradeDifficulty4QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty5QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirementOr>
+    <CRequirementOr id="OrCountUpgradeDifficulty5Through6">
+        <OperandArray value="CountUpgradeDifficulty5QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirementOr>
+    <CRequirementOr id="OrCountUpgradeDifficulty3Through5">
+        <OperandArray value="CountUpgradeDifficulty3QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty4QueuedOrBetter"/>
+        <OperandArray value="CountUpgradeDifficulty5QueuedOrBetter"/>
+    </CRequirementOr>
+    <CRequirementNot id="NotOrCountUpgradeDifficulty2Through6">
+        <OperandArray index="0" value="OrCountUpgradeDifficulty2Through6"/>
+    </CRequirementNot>
+    <CRequirementNot id="NotOrCountUpgradeDifficulty3Through6">
+        <OperandArray index="0" value="OrCountUpgradeDifficulty3Through6"/>
+    </CRequirementNot>
+    <CRequirementNot id="NotOrCountUpgradeDifficulty4Through6">
+        <OperandArray index="0" value="OrCountUpgradeDifficulty4Through6"/>
+    </CRequirementNot>
+    <CRequirementNot id="NotOrCountUpgradeDifficulty5Through6">
+        <OperandArray index="0" value="OrCountUpgradeDifficulty5Through6"/>
+    </CRequirementNot>
+    <CRequirementAnd id="AndNoSpawningDifficulty4">
+        <OperandArray value="NotCountUpgradeStopSpawningCompleteOnly"/>
+        <OperandArray value="OrCountUpgradeDifficulty4Through6"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndNoSpawningDifficulty5">
+        <OperandArray value="NotCountUpgradeStopSpawningCompleteOnly"/>
+        <OperandArray value="OrCountUpgradeDifficulty5Through6"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="AndNoSpawningDifficulty6">
+        <OperandArray value="NotCountUpgradeStopSpawningCompleteOnly"/>
+        <OperandArray value="CountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirementAnd>
 </Catalog>

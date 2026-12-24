@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Catalog>
     <CValidatorUnitCompareVital id="80Life">
         <ResultFailed value="RequiresHealTarget"/>
@@ -13,6 +13,22 @@
         <AreaArray Count="0" Radius="10"/>
         <SearchFilters value="Visible;Self,Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
     </CValidatorLocationEnumArea>
+    <CValidatorUnitCompareBehaviorCount id="HaveLaserGuidedCannon">
+        <WhichUnit Value="Caster"/>
+        <Compare value="GE"/>
+        <Value value="1"/>
+        <Behavior value="LaserGuidedCannon"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="HaveLaserGuidedCannonTank">
+        <WhichUnit Value="Caster"/>
+        <Compare value="GE"/>
+        <Value value="1"/>
+        <Behavior value="LaserGuided90mmCannon"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="LaserGuidedCannonShock">
+        <WhichUnit Value="Caster"/>
+        <Behavior value="LaserGuidedCannon"/>
+    </CValidatorUnitCompareBehaviorCount>
     <CValidatorUnitCompareBehaviorCount id="ObscuringBlink">
         <WhichUnit Value="Caster"/>
         <Behavior value="ObscuringBlinkMarker"/>
@@ -28,6 +44,10 @@
     <CValidatorUnitCompareBehaviorCount id="EvolvedStrain">
         <WhichUnit Value="Caster"/>
         <Behavior value="EvolvedStrain"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="LaserGuidedCannonTank">
+        <WhichUnit Value="Caster"/>
+        <Behavior value="LaserGuided90mmCannon"/>
     </CValidatorUnitCompareBehaviorCount>
     <CValidatorUnitCompareBehaviorCount id="TerrazineBioweapon">
         <Behavior value="TerrazineBioweapon"/>
@@ -525,6 +545,11 @@
     <CValidatorUnitCompareBehaviorCount id="HasMarksman">
         <Behavior value="Marksman"/>
     </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareField id="SpellboundHasEnergy">
+        <Field value="EnergyMax"/>
+        <Compare value="GE"/>
+        <Value value="1"/>
+    </CValidatorUnitCompareField>
     <CValidatorUnitCompareBehaviorCount id="HasSpellbound">
         <Behavior value="Spellbound"/>
     </CValidatorUnitCompareBehaviorCount>
@@ -773,6 +798,40 @@
         <WhichUnit Value="Caster"/>
         <Behavior value="RiftShieldDummy"/>
     </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="GuardianShieldBubbleInactive2">
+        <WhichUnit Value="Caster"/>
+        <Behavior value="GuardianShieldBubble2"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="RiftShieldBubbleInactive">
+        <WhichUnit Value="Caster"/>
+        <Behavior value="RiftShieldBubble"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorLocationCompareRange id="ZagaraLeashOutOfRange">
+        <WhichLocation Value="TargetUnit"/>
+        <Compare value="GT"/>
+        <Range value="12"/>
+    </CValidatorLocationCompareRange>
+    <CValidatorUnitType id="SwannTurretTypeDevastation">
+        <Value value="DevastationTurret"/>
+    </CValidatorUnitType>
+    <CValidatorUnitType id="SwannTurretTypeMedStation">
+        <Value value="DevestationTurret2"/>
+    </CValidatorUnitType>
+    <CValidatorUnitType id="SwannTurretTypeFlamingBetty">
+        <Value value="FlamingBetty2"/>
+    </CValidatorUnitType>
+    <CValidatorCombine id="SwannTurretIsAny">
+        <Type value="Or"/>
+        <CombineArray value="SwannTurretTypeDevastation"/>
+        <CombineArray value="SwannTurretTypeMedStation"/>
+        <CombineArray value="SwannTurretTypeFlamingBetty"/>
+    </CValidatorCombine>
+    <CValidatorLocationEnumArea id="SwannTurretSpaceClear">
+        <WhichLocation Value="TargetPoint"/>
+        <AreaArray Count="0" Radius="0.5" Validator="SwannTurretIsAny"/>
+        <SearchFilters value="-;Missile,Dead,Hidden"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+    </CValidatorLocationEnumArea>
     <CValidatorUnitCompareBehaviorCount id="DonaldTrumpMakeAmericaGreatAgain">
         <Behavior value="MakeAmericaGreatAgain"/>
     </CValidatorUnitCompareBehaviorCount>
@@ -1370,6 +1429,18 @@
         <Compare value="LT"/>
         <Value value="1"/>
         <Behavior value="DisableAbilitiesCargo"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="IsNotMilitarizedTransportCargo">
+        <WhichUnit Value="Caster"/>
+        <Compare value="LT"/>
+        <Value value="1"/>
+        <Behavior value="RangeBonusMilitarizedTransport"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="IsNotBunkerCargo">
+        <WhichUnit Value="Caster"/>
+        <Compare value="LT"/>
+        <Value value="1"/>
+        <Behavior value="BunkerWeaponRangeBonus2"/>
     </CValidatorUnitCompareBehaviorCount>
     <CValidatorUnitCompareBehaviorCount id="HaveVolatileBurstBuilding2">
         <WhichUnit Value="Caster"/>
@@ -2960,7 +3031,7 @@
     <CValidatorPlayerRequirement id="HardDifficulty">
         <ResultNoPlayer value="Error"/>
         <Find value="1"/>
-        <Value value="UseAdrenalGlands"/>
+        <Value value="Difficulty3"/>
     </CValidatorPlayerRequirement>
     <CValidatorCombine id="ZerglingUpgradedDeathByAcid2">
         <Type value="And"/>
@@ -3024,7 +3095,29 @@
         <State value="InsideTransport"/>
     </CValidatorUnitState>
     <CValidatorCombine id="NotInsideTransport">
-        <Type value="Nor"/>
         <CombineArray value="IsInsideTransport"/>
     </CValidatorCombine>
+    <CValidatorLocationEnumArea id="TargetNearby8Range" parent="HostileSearch">
+        <AreaArray Compare="GE" Count="1" Radius="8"/>
+        <SearchFlags index="ExtendByUnitRadius" value="1"/>
+        <SearchFilters value="Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorPlayerRequirement id="EliteRollDifficulty5">
+        <ResultNoPlayer value="Error"/>
+        <Find value="1"/>
+        <Value value="HaveNoSpawningDifficulty5"/>
+    </CValidatorPlayerRequirement>
+    <CValidatorPlayerRequirement id="EliteRollDifficulty6">
+        <ResultNoPlayer value="Error"/>
+        <Find value="1"/>
+        <Value value="HaveNoSpawningDifficulty6"/>
+    </CValidatorPlayerRequirement>
+    <CValidatorUnitCompareDeath id="NotRemovedDeath">
+        <WhichUnit Value="Caster"/>
+        <Compare value="NE"/>
+        <Value value="Remove"/>
+    </CValidatorUnitCompareDeath>
+    <CValidatorLocationCompareRange id="TeleportBandNear"><EditorCategories value=""/><WhichLocation Value="SourceUnit"/><Compare value="LT"/><Range value="20"/><Value Value="TargetPoint"/></CValidatorLocationCompareRange>
+    <CValidatorLocationCompareRange id="TeleportBandMid"><EditorCategories value=""/><WhichLocation Value="SourceUnit"/><Compare value="LT"/><Range value="60"/><Value Value="TargetPoint"/></CValidatorLocationCompareRange>
+    <CValidatorLocationCompareRange id="TeleportBandFar"><EditorCategories value=""/><WhichLocation Value="SourceUnit"/><Compare value="LT"/><Range value="120"/><Value Value="TargetPoint"/></CValidatorLocationCompareRange>
 </Catalog>

@@ -93,11 +93,11 @@
         <InfoIcon value="Icons\Buttons\btn-ability-zerg-consumeessence-hots.dds"/>
         <EditorCategories value="Race:Terran,AbilityorEffectType:Structures"/>
         <Duration value="6"/>
-        <Modification AttackSpeedMultiplier="1.5">
-            <DamageDealtFraction index="Spell" value="0.5"/>
-            <DamageDealtFraction index="Melee" value="0.5"/>
-            <DamageDealtFraction index="Ranged" value="0.5"/>
-            <DamageDealtFraction index="Splash" value="0.5"/>
+        <Modification AttackSpeedMultiplier="1.2">
+            <DamageDealtFraction index="Spell" value="0.25"/>
+            <DamageDealtFraction index="Melee" value="0.25"/>
+            <DamageDealtFraction index="Ranged" value="0.25"/>
+            <DamageDealtFraction index="Splash" value="0.25"/>
             <LifeArmorBonus value="100"/>
         </Modification>
         <DamageResponse>
@@ -151,6 +151,27 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Duration value="8"/>
     </CBehaviorBuff>
+    <CBehaviorBuff id="CloakedEnemy">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-cloak.dds"/>
+        <Modification>
+            <StateFlags index="Cloak" value="1"/>
+        </Modification>
+        <Requirements value="Difficulty2"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EnergyNovaBurn">
+        <Tooltip value="Button/Tooltip/EnergyNova2"/>
+        <Alignment value="Positive"/>
+        <Cost>
+            <Charge Link="Behavior/HealingAura"/>
+            <Cooldown Link="Behavior/HealingAura"/>
+        </Cost>
+        <InfoIcon value="Assets\Textures\btn-ability-terran-emp-color.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <Duration value="30"/>
+        <Period value="0.25"/>
+        <PeriodicEffect value="EnergyNovaDoTDamage2"/>
+    </CBehaviorBuff>
     <CBehaviorBuff id="RoachlingFate3" parent="TimedLife">
         <InfoIcon value="Assets\Textures\btn-ability-zerg-explode.dds"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
@@ -188,6 +209,16 @@
         <Duration value="5"/>
         <Period value="0.2"/>
         <PeriodicEffect value="SingleOutSearchArea"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnInferiorKerrigan3">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Requirements value="Difficulty2Not"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="InferiorKerrigan3"/>
+        </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="TargetingUplink">
         <Tooltip value="Button/Tooltip/TargetingUplink"/>
@@ -264,12 +295,13 @@
         <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-ability-zerg-creepmove.dds"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <MaxStackCount value="18"/>
+        <MaxStackCount value="9"/>
         <Duration value="6"/>
         <Modification>
             <DamageDealtFraction index="Melee" value="0.1"/>
             <DamageDealtFraction index="Splash" value="0.1"/>
         </Modification>
+        <BuffFlags index="RefreshStack" value="1"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="HollowedEntity">
         <Alignment value="Negative"/>
@@ -734,7 +766,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.5"/>
-        <InitialEffect value="PsiStormDamageInitial2232"/>
+        <InitialEffect value="PsiStormDamage2232"/>
         <RefreshEffect value="KarassPsiStormDamageReference2332"/>
         <PeriodicEffect value="PsiStormDamage2232"/>
     </CBehaviorBuff>
@@ -855,7 +887,7 @@
         </Cost>
         <InfoIcon value="Assets\Textures\btn-ability-protoss-hallucination-color.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <MaxStackCount value="12"/>
+        <MaxStackCount value="3"/>
         <Duration value="6"/>
         <Period value="0.25"/>
         <InitialEffect value="SeverDamageBurn"/>
@@ -988,7 +1020,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.5"/>
-        <InitialEffect value="PsiStormDamageInitial223"/>
+        <InitialEffect value="PsiStormDamage223"/>
         <RefreshEffect value="KarassPsiStormDamageReference233"/>
         <PeriodicEffect value="PsiStormDamage223"/>
         <Requirements value="Hard"/>
@@ -1007,7 +1039,7 @@
         <InfoIcon value="Assets\Textures\btn-ability-kerrigan-malignantcreep.dds"/>
         <BuffFlags index="Extend" value="1"/>
         <BuffFlags index="RefreshStack" value="1"/>
-        <MaxStackCount value="20"/>
+        <MaxStackCount value="10"/>
         <Duration value="10"/>
         <DamageResponse ModifyFraction="0.98">
             <Chance value="1"/>
@@ -1364,7 +1396,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6"/>
         <Period value="0.5"/>
-        <InitialEffect value="AstralShiftDamageSecondaryInitial"/>
+        <InitialEffect value="AstralShiftDamageSecondary"/>
         <PeriodicEffect value="AstralShiftDamageSecondary"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="AstralShiftDamaged">
@@ -1528,7 +1560,7 @@
     <CBehaviorBuff id="ChainShockwaveMarker22">
         <InfoFlags index="Hidden" value="1"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <Duration value="0.08"/>
+        <Duration value="0.3"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="CrackCocaine">
         <Tooltip value="Button/Tooltip/CrackCocaine"/>
@@ -1537,10 +1569,10 @@
         <DisplayDuration index="Self" value="1"/>
         <DisplayDuration index="Ally" value="1"/>
         <Duration value="5"/>
-        <Modification MoveSpeedMultiplier="2" AttackSpeedMultiplier="3">
-            <DamageDealtFraction index="Spell" value="2"/>
-            <DamageDealtFraction index="Melee" value="2"/>
-            <DamageDealtFraction index="Splash" value="2"/>
+        <Modification MoveSpeedMultiplier="2" AttackSpeedMultiplier="1.5">
+            <DamageDealtFraction index="Spell" value="0.5"/>
+            <DamageDealtFraction index="Melee" value="0.5"/>
+            <DamageDealtFraction index="Splash" value="0.5"/>
             <VitalRegenMultiplier index="Life" value="2"/>
         </Modification>
         <DamageResponse ModifyFraction="1.2">
@@ -1557,11 +1589,11 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <SortIndex value="20"/>
         <MaxPoints value="2000"/>
-        <Modification AttackSpeedMultiplier="1.0001">
+        <Modification>
             <DamageDealtFraction index="Melee" value="0.001"/>
-            <DamageDealtFraction index="Ranged" value="0.0005"/>
-            <DamageDealtFraction index="Splash" value="0.0005"/>
-            <DamageDealtFraction index="NoProc" value="0.0005"/>
+            <DamageDealtFraction index="Ranged" value="0.0004"/>
+            <DamageDealtFraction index="Splash" value="0.0004"/>
+            <DamageDealtFraction index="NoProc" value="0.0004"/>
         </Modification>
     </CBehaviorAttribute>
     <CBehaviorBuff id="ExecuteCount">
@@ -1610,9 +1642,9 @@
         <Alignment value="Negative"/>
         <InfoIcon value="Assets\Textures\btn-ability-stetmann-garyselfhealing.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <MaxStackCount value="10"/>
+        <MaxStackCount value="5"/>
         <Duration value="12"/>
-        <Period value="0.2"/>
+        <Period value="0.25"/>
         <PeriodicEffect value="LeechingSerumSADamage"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="NullImplosion">
@@ -1706,11 +1738,10 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <SortIndex value="30"/>
         <MaxPoints value="3000"/>
-        <Modification SightBonus="0.0005">
-            <DamageDealtFraction index="Spell" value="0.0005"/>
-            <DamageDealtFraction index="NoProc" value="0.0005"/>
-            <VitalMaxFractionArray index="Energy" value="0.0001"/>
-            <VitalRegenArray index="Energy" value="0.00975"/>
+        <Modification SightBonus="0.0004">
+            <DamageDealtFraction index="Spell" value="0.0004"/>
+            <DamageDealtFraction index="NoProc" value="0.0004"/>
+            <VitalRegenArray index="Energy" value="0.0078"/>
         </Modification>
     </CBehaviorAttribute>
     <CBehaviorBuff id="LaunderMoney">
@@ -1990,10 +2021,10 @@
         <MaxPoints value="2000"/>
         <Modification ShieldArmorBonus="0.025">
             <LifeArmorBonus value="0.025"/>
-            <VitalMaxFractionArray index="Life" value="0.0005"/>
-            <VitalMaxFractionArray index="Shields" value="0.0005"/>
-            <VitalRegenArray index="Life" value="0.00975"/>
-            <VitalRegenArray index="Shields" value="0.00975"/>
+            <VitalMaxFractionArray index="Life" value="0.0004"/>
+            <VitalMaxFractionArray index="Shields" value="0.0004"/>
+            <VitalRegenArray index="Life" value="0.0078"/>
+            <VitalRegenArray index="Shields" value="0.0078"/>
         </Modification>
     </CBehaviorAttribute>
     <CBehaviorBuff id="Vaccinate">
@@ -2023,14 +2054,15 @@
         <Alignment value="Positive"/>
         <InfoIcon value="Assets\Textures\btn-ability-mengsk-trooper-advancedconstruction.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <MaxStackCount value="100"/>
+        <MaxStackCount value="50"/>
         <Duration value="20"/>
         <Modification>
-            <DamageDealtScaled index="Melee" value="10"/>
-            <DamageDealtScaled index="Ranged" value="10"/>
-            <DamageDealtScaled index="Splash" value="10"/>
+            <DamageDealtScaled index="Melee" value="80"/>
+            <DamageDealtScaled index="Ranged" value="80"/>
+            <DamageDealtScaled index="Splash" value="80"/>
             <LifeArmorBonus value="2"/>
         </Modification>
+        <BuffFlags index="RefreshStack" value="1"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="ObamiumRadiation2">
         <Alignment value="Negative"/>
@@ -2197,7 +2229,7 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification>
-            <DamageDealtFraction index="Ranged" value="0.1"/>
+            <DamageDealtFraction index="Melee" value="0.1"/>
             <VitalMaxFractionArray index="Life" value="0.2"/>
             <VitalRegenArray index="Energy" value="5"/>
         </Modification>
@@ -2763,14 +2795,6 @@
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
-    <CBehaviorBuff id="PinnacleEHP">
-        <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
-        <InfoFlags index="Hidden" value="1"/>
-        <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="0.3846">
-            <Chance value="1"/>
-        </DamageResponse>
-    </CBehaviorBuff>
     <CBehaviorBuff id="NarudExtra">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
@@ -2783,15 +2807,7 @@
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="0.3846">
-            <Chance value="1"/>
-        </DamageResponse>
-    </CBehaviorBuff>
-    <CBehaviorBuff id="PinnacleEHPTrio">
-        <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
-        <InfoFlags index="Hidden" value="1"/>
-        <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="0.5">
+        <DamageResponse Minimum="1" ModifyFraction="0.3845">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
@@ -2810,8 +2826,8 @@
         <Alignment value="Negative"/>
         <InfoIcon value="Icons\Buttons\btn-l2d-techupgrade-terran-bearclawnozzles.dds"/>
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
-        <MaxStackCount value="800"/>
-        <MaxStackCountPerCaster value="42"/>
+        <MaxStackCount value="12"/>
+        <MaxStackCountPerCaster value="3"/>
         <Duration value="6"/>
         <Period value="0.25"/>
         <PeriodicEffect value="ViralPlasmaDoTDamage2"/>
@@ -2837,7 +2853,7 @@
             <DamageTotalMultiplier index="Splash" value="1"/>
             <DamageTotalMultiplier index="NoProc" value="1"/>
         </Modification>
-        <DamageResponse ModifyFraction="1">
+        <DamageResponse>
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
@@ -3071,22 +3087,9 @@
         <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-ability-protoss-stasistrap.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <Modification>
-            <VitalDamageGainArray index="Life">
-                <KindArray index="Spell" value="0.2"/>
-                <KindArray index="Melee" value="0.2"/>
-                <KindArray index="Ranged" value="0.2"/>
-                <KindArray index="Splash" value="0.2"/>
-                <KindArray index="NoProc" value="0.2"/>
-            </VitalDamageGainArray>
-            <VitalDamageGainArray index="Shields">
-                <KindArray index="Spell" value="0.2"/>
-                <KindArray index="Melee" value="0.2"/>
-                <KindArray index="Ranged" value="0.2"/>
-                <KindArray index="Splash" value="0.2"/>
-                <KindArray index="NoProc" value="0.2"/>
-            </VitalDamageGainArray>
-        </Modification>
+        <DamageResponse Minimum="1" ModifyFraction="0.8">
+            <Chance value="1"/>
+        </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="InstantMorph2">
         <InfoFlags index="Hidden" value="1"/>
@@ -3211,7 +3214,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.571"/>
-        <InitialEffect value="VoidTendrilDamageFieldDamageInitial2"/>
+        <InitialEffect value="VoidTendrilDamageFieldDamage2"/>
         <PeriodicEffect value="VoidTendrilDamageFieldDamage2"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="VoidTendrilDeathGripBeamHeight2" parent="TimedLife">
@@ -3705,7 +3708,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.5"/>
-        <InitialEffect value="PoisonDeathDamageInitial"/>
+        <InitialEffect value="PoisonDeathImpactSet"/>
         <RefreshEffect value="PoisonDeathDamageReference"/>
         <PeriodicEffect value="PoisonDeathImpactSet"/>
         <Tooltip value="Button/Tooltip/PoisonDeath"/>
@@ -3910,6 +3913,9 @@
         </Modification>
         <InitialEffect value="ApplyMightAura"/>
         <BehaviorFlags index="Permanent" value="1"/>
+        <DisableValidatorArray value="IsNotMedivacCargo"/>
+        <DisableValidatorArray value="IsNotMilitarizedTransportCargo"/>
+        <DisableValidatorArray value="IsNotBunkerCargo"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="MightSlowAura">
         <InfoFlags index="Hidden" value="1"/>
@@ -3968,11 +3974,11 @@
             <DamageDealtFraction index="NoProc" value="0">
                 <AccumulatorArray value="BracedCarrierExtra"/>
             </DamageDealtFraction>
-            <DamageTotalMultiplier index="Spell" value="0.01"/>
-            <DamageTotalMultiplier index="Melee" value="0.01"/>
-            <DamageTotalMultiplier index="Ranged" value="0.01"/>
-            <DamageTotalMultiplier index="Splash" value="0.01"/>
-            <DamageTotalMultiplier index="NoProc" value="0.01"/>
+            <DamageTotalMultiplier index="Spell" value="0.05"/>
+            <DamageTotalMultiplier index="Melee" value="0.05"/>
+            <DamageTotalMultiplier index="Ranged" value="0.05"/>
+            <DamageTotalMultiplier index="Splash" value="0.05"/>
+            <DamageTotalMultiplier index="NoProc" value="0.05"/>
         </Modification>
         <DisableValidatorArray value="SourceIsNotMoving"/>
         <RemoveValidatorArray value="HasBulwark"/>
@@ -4111,10 +4117,10 @@
         <TimeScaleSource Value="Unknown"/>
         <Modification>
             <DamageDealtFraction index="Spell" value="0">
-                <AccumulatorArray value="SpellboundEnergy"/>
+                <AccumulatorArray value="SpellboundEnergySafe"/>
             </DamageDealtFraction>
             <DamageDealtFraction index="NoProc" value="0">
-                <AccumulatorArray value="SpellboundEnergy"/>
+                <AccumulatorArray value="SpellboundEnergySafe"/>
             </DamageDealtFraction>
             <DamageTotalMultiplier index="Spell" value="0.2"/>
             <DamageTotalMultiplier index="NoProc" value="0.2"/>
@@ -4153,6 +4159,8 @@
         <PeriodicEffect value="VigorSearch"/>
         <DisableValidatorArray value="NotDeadOrConstruction"/>
         <DisableValidatorArray value="IsNotMedivacCargo"/>
+        <DisableValidatorArray value="IsNotMilitarizedTransportCargo"/>
+        <DisableValidatorArray value="IsNotBunkerCargo"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="MiniUnit">
         <InfoFlags index="Hidden" value="1"/>
@@ -4197,22 +4205,9 @@
         <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-upgrade-protoss-alarak-supplicantsacrifice-cooldown.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <Modification>
-            <VitalDamageGainArray index="Life">
-                <KindArray index="Spell" value="0.1"/>
-                <KindArray index="Melee" value="0.1"/>
-                <KindArray index="Ranged" value="0.1"/>
-                <KindArray index="Splash" value="0.1"/>
-                <KindArray index="NoProc" value="0.1"/>
-            </VitalDamageGainArray>
-            <VitalDamageGainArray index="Shields">
-                <KindArray index="Spell" value="0.1"/>
-                <KindArray index="Melee" value="0.1"/>
-                <KindArray index="Ranged" value="0.1"/>
-                <KindArray index="Splash" value="0.1"/>
-                <KindArray index="NoProc" value="0.1"/>
-            </VitalDamageGainArray>
-        </Modification>
+        <DamageResponse Minimum="1" ModifyFraction="0.9">
+            <Chance value="1"/>
+        </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="HybridViperVision22">
         <InfoFlags index="Hidden" value="1"/>
@@ -4378,13 +4373,13 @@
         <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-unit-zerg-queen.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <Modification MoveSpeedBonus="1.5" AttackSpeedMultiplier="1.5">
-            <DamageDealtFraction index="Spell" value="1"/>
-            <DamageDealtFraction index="Melee" value="1"/>
-            <DamageDealtFraction index="Ranged" value="1"/>
-            <DamageDealtFraction index="Splash" value="1"/>
-            <DamageDealtFraction index="NoProc" value="1"/>
-            <VitalMaxFractionArray index="Life" value="1"/>
+        <Modification MoveSpeedBonus="1.25" AttackSpeedMultiplier="1.25">
+            <DamageDealtFraction index="Spell" value="0.5"/>
+            <DamageDealtFraction index="Melee" value="0.5"/>
+            <DamageDealtFraction index="Ranged" value="0.5"/>
+            <DamageDealtFraction index="Splash" value="0.5"/>
+            <DamageDealtFraction index="NoProc" value="0.5"/>
+            <VitalMaxFractionArray index="Life" value="0.5"/>
         </Modification>
         <DamageResponse ModifyFraction="0.75">
             <Chance value="1"/>
@@ -4446,7 +4441,7 @@
         <Alignment value="Negative"/>
         <InfoIcon value="Assets\Textures\btn-ability-zerg-plague.dds"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <MaxStackCount value="5"/>
+        <MaxStackCount value="100"/>
         <Duration value="8"/>
         <Period value="0.25"/>
         <PeriodicEffect value="DefilerMPPlagueDamage2"/>
@@ -4921,11 +4916,17 @@
             <DamageTotalMultiplier index="Ranged" value="3"/>
             <DamageTotalMultiplier index="Splash" value="3"/>
             <DamageTotalMultiplier index="NoProc" value="3"/>
-            <VitalMaxArray index="Life" value="75000"/>
-            <VitalMaxFractionArray index="Life" value="5"/>
-            <VitalRegenMultiplier index="Life" value="5"/>
         </Modification>
-        <DamageResponse Maximum="5000" ModifyFraction="0.2"/>
+        <DamageResponse Maximum="5000" ModifyFraction="0.0333"/>
+        <InitialEffect value="DemonicVitalityAB"/>
+        <Alignment value="Positive"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DemonicVitality">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <Modification>
+            <VitalMaxArray index="Life" value="75000"/>
+        </Modification>
         <Alignment value="Positive"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="DemonicHero">
@@ -5159,13 +5160,13 @@
         <Alignment value="Negative"/>
         <InfoIcon value="Assets\Textures\btn-ability-zerg-parasiticbomb.dds"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <MaxStackCount value="50"/>
+        <MaxStackCount value="8"/>
         <Duration value="5"/>
         <Period value="0.25"/>
         <PeriodicEffect value="ParasiticBombSearchEffect2"/>
         <FinalEffect value="ParasiticBombCU2"/>
         <AINotifyEffect value="ParasiticBombSearchEffect"/>
-        <MaxStackCountPerCaster value="50"/>
+        <MaxStackCountPerCaster value="8"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="ParasiticBombSecondaryUnitSearch2">
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
@@ -5446,7 +5447,7 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification>
-            <DamageDealtFraction index="Melee" value="0.15"/>
+            <DamageDealtFraction index="Spell" value="0.15"/>
             <VitalMaxFractionArray index="Life" value="0.2"/>
             <VitalRegenArray index="Life" value="20"/>
         </Modification>
@@ -5593,12 +5594,12 @@
         <InfoIcon value="Icons\Buttons\btn-custom-terran-battlecruiser-merc.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Duration value="0.25"/>
-        <Modification LifeArmorMultiplier="1.35">
-            <DamageDealtFraction index="Spell" value="0.35"/>
-            <DamageDealtFraction index="Melee" value="0.35"/>
-            <DamageDealtFraction index="Ranged" value="0.35"/>
-            <DamageDealtFraction index="Splash" value="0.35"/>
-            <DamageDealtFraction index="NoProc" value="0.35"/>
+        <Modification LifeArmorMultiplier="1.15">
+            <DamageDealtFraction index="Spell" value="0.15"/>
+            <DamageDealtFraction index="Melee" value="0.15"/>
+            <DamageDealtFraction index="Ranged" value="0.15"/>
+            <DamageDealtFraction index="Splash" value="0.15"/>
+            <DamageDealtFraction index="NoProc" value="0.15"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="WarSprint">
@@ -5980,14 +5981,14 @@
         <Alignment value="Positive"/>
         <InfoIcon value="Assets\Textures\btn-ability-kerrigan-fury.dds"/>
         <BuffFlags index="RefreshStack" value="1"/>
-        <MaxStackCount value="20"/>
-        <Duration value="7"/>
+        <MaxStackCount value="10"/>
+        <Duration value="12"/>
         <Modification AttackSpeedMultiplier="1.05">
-            <DamageDealtFraction index="Spell" value="0.05"/>
-            <DamageDealtFraction index="Melee" value="0.05"/>
-            <DamageDealtFraction index="Ranged" value="0.05"/>
-            <DamageDealtFraction index="Splash" value="0.05"/>
-            <DamageDealtFraction index="NoProc" value="0.05"/>
+            <DamageDealtFraction index="Spell" value="0.1"/>
+            <DamageDealtFraction index="Melee" value="0.1"/>
+            <DamageDealtFraction index="Ranged" value="0.1"/>
+            <DamageDealtFraction index="Splash" value="0.1"/>
+            <DamageDealtFraction index="NoProc" value="0.1"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="MercenaryPlatingReact">
@@ -7250,9 +7251,9 @@
         <Alignment value="Positive"/>
         <InfoIcon value="Assets\Textures\btn-ability-nova-neckbreaker.dds"/>
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
-        <MaxStackCount value="200"/>
+        <MaxStackCount value="50"/>
         <Modification>
-            <DamageDealtFraction index="Spell" value="0.01"/>
+            <DamageDealtFraction index="Spell" value="0.04"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="StationaryEnergyBeam">
@@ -7283,11 +7284,11 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <DisableValidatorArray value="Life30"/>
         <Modification MoveSpeedBonus="0.1992" ShieldArmorBonus="150">
-            <DamageTotalMultiplier index="Spell" value="-0.3"/>
-            <DamageTotalMultiplier index="Melee" value="-0.3"/>
-            <DamageTotalMultiplier index="Ranged" value="-0.3"/>
-            <DamageTotalMultiplier index="Splash" value="-0.3"/>
-            <DamageTotalMultiplier index="NoProc" value="-0.3"/>
+            <DamageTotalMultiplier index="Spell" value="-0.1"/>
+            <DamageTotalMultiplier index="Melee" value="-0.1"/>
+            <DamageTotalMultiplier index="Ranged" value="-0.1"/>
+            <DamageTotalMultiplier index="Splash" value="-0.1"/>
+            <DamageTotalMultiplier index="NoProc" value="-0.1"/>
             <LifeArmorBonus value="150"/>
         </Modification>
     </CBehaviorBuff>
@@ -7301,11 +7302,11 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <DisableValidatorArray value="Life50"/>
         <Modification MoveSpeedBonus="0.1992" ShieldArmorBonus="150">
-            <DamageTotalMultiplier index="Spell" value="-0.3"/>
-            <DamageTotalMultiplier index="Melee" value="-0.3"/>
-            <DamageTotalMultiplier index="Ranged" value="-0.3"/>
-            <DamageTotalMultiplier index="Splash" value="-0.3"/>
-            <DamageTotalMultiplier index="NoProc" value="-0.3"/>
+            <DamageTotalMultiplier index="Spell" value="-0.1"/>
+            <DamageTotalMultiplier index="Melee" value="-0.1"/>
+            <DamageTotalMultiplier index="Ranged" value="-0.1"/>
+            <DamageTotalMultiplier index="Splash" value="-0.1"/>
+            <DamageTotalMultiplier index="NoProc" value="-0.1"/>
             <LifeArmorBonus value="150"/>
         </Modification>
     </CBehaviorBuff>
@@ -7319,11 +7320,11 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <DisableValidatorArray value="Life70"/>
         <Modification MoveSpeedBonus="0.1992" ShieldArmorBonus="150">
-            <DamageTotalMultiplier index="Spell" value="-0.3"/>
-            <DamageTotalMultiplier index="Melee" value="-0.3"/>
-            <DamageTotalMultiplier index="Ranged" value="-0.3"/>
-            <DamageTotalMultiplier index="Splash" value="-0.3"/>
-            <DamageTotalMultiplier index="NoProc" value="-0.3"/>
+            <DamageTotalMultiplier index="Spell" value="-0.1"/>
+            <DamageTotalMultiplier index="Melee" value="-0.1"/>
+            <DamageTotalMultiplier index="Ranged" value="-0.1"/>
+            <DamageTotalMultiplier index="Splash" value="-0.1"/>
+            <DamageTotalMultiplier index="NoProc" value="-0.1"/>
             <LifeArmorBonus value="150"/>
         </Modification>
     </CBehaviorBuff>
@@ -7340,17 +7341,19 @@
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="ObamacareAllied">
-        <Tooltip value="Button/Tooltip/ObamacareAllied"/>
+        <Tooltip value="Button/Tooltip/Obamacare"/>
         <Alignment value="Positive"/>
         <InfoIcon value="Assets\Textures\btn-research-terran-vanadiumplating.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Duration value="8"/>
-        <Modification MoveSpeedMultiplier="2" AttackSpeedMultiplier="3">
-            <DamageDealtFraction index="Spell" value="0.5"/>
-            <DamageDealtFraction index="Melee" value="0.5"/>
-            <DamageDealtFraction index="Ranged" value="0.5"/>
-            <DamageDealtFraction index="Splash" value="0.5"/>
-            <DamageDealtFraction index="NoProc" value="0.5"/>
+        <Modification MoveSpeedMultiplier="1" AttackSpeedMultiplier="1" LifeArmorBonus="75" ShieldArmorBonus="75">
+            <DamageDealtFraction index="Spell" value="0"/>
+            <DamageDealtFraction index="Melee" value="0"/>
+            <DamageDealtFraction index="Ranged" value="0"/>
+            <DamageDealtFraction index="Splash" value="0"/>
+            <DamageDealtFraction index="NoProc" value="0"/>
+            <VitalRegenArray index="Life" value="150"/>
+            <VitalRegenArray index="Shields" value="150"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="ObamacareAura">
@@ -7435,7 +7438,6 @@
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="NarudServantofAmonBuff" parent="PinnacleResistence">
-        <Flags index="Hidden" value="1"/>
         <Name value="Behavior/Name/NarudServantofAmonBuff"/>
         <Tooltip value="Behavior/Tooltip/NarudServantofAmonBuff"/>
         <Alignment value="Neutral"/>
@@ -7443,7 +7445,6 @@
             <Charge Link="Behavior/EvolvedRoach"/>
             <Cooldown Link="Behavior/EvolvedRoach"/>
         </Cost>
-        <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-unit-zerg-narud.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <DamageResponse ClampMaximum="100000"/>
@@ -7456,7 +7457,6 @@
             <Charge Link="Behavior/EvolvedRoach"/>
             <Cooldown Link="Behavior/EvolvedRoach"/>
         </Cost>
-        <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-unit-zerg-narud.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <DamageResponse ClampMaximum="100000"/>
@@ -7540,7 +7540,7 @@
         <DisplayDuration index="Neutral" value="1"/>
         <DisplayDuration index="Enemy" value="1"/>
         <Duration value="7"/>
-        <Modification MoveSpeedMultiplier="2" AttackSpeedMultiplier="3">
+        <Modification MoveSpeedMultiplier="2" AttackSpeedMultiplier="1.5">
             <DamageDealtFraction index="Spell" value="0.5"/>
             <DamageDealtFraction index="Melee" value="0.5"/>
             <DamageDealtFraction index="Ranged" value="0.5"/>
@@ -8055,10 +8055,10 @@
             <Chance value="1"/>
         </DamageResponse>
         <Modification>
-            <DamageDealtFraction index="Spell" value="-0.75"/>
-            <DamageDealtFraction index="Melee" value="-0.75"/>
-            <DamageDealtFraction index="Ranged" value="-0.75"/>
-            <DamageDealtFraction index="Splash" value="-0.75"/>
+            <DamageDealtFraction index="Spell" value="-0.25"/>
+            <DamageDealtFraction index="Melee" value="-0.25"/>
+            <DamageDealtFraction index="Ranged" value="-0.25"/>
+            <DamageDealtFraction index="Splash" value="-0.25"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="Blue">
@@ -8214,7 +8214,7 @@
         <InfoIcon value="Assets\Textures\btn-ability-zerg-dehaka-guardian-primordialfury.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Duration value="0.26"/>
-        <Modification ShieldArmorBonus="25">
+        <Modification ShieldArmorBonus="25" LifeArmorMultiplier="1.3" ShieldArmorMultiplier="1.3">
             <LifeArmorBonus value="25"/>
         </Modification>
     </CBehaviorBuff>
@@ -9255,12 +9255,12 @@
         </Cost>
         <InfoIcon value="Assets\Textures\btn-ability-protoss-hallucination-color.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <MaxStackCount value="100"/>
+        <MaxStackCount value="10"/>
         <Duration value="25"/>
         <Modification>
             <ModifyFlags index="Reveal" value="1"/>
             <ModifyFlags index="ShareSight" value="1"/>
-            <LifeArmorBonus value="-2"/>
+            <LifeArmorBonus value="-20"/>
         </Modification>
         <DamageResponse>
             <Cost>
@@ -9280,7 +9280,7 @@
         <Tooltip value="Button/Tooltip/DeadlySaliva"/>
         <InfoIcon value="Assets\Textures\btn-upgrade-zerg-bileducts.dds"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <MaxStackCount value="60"/>
+        <MaxStackCount value="5"/>
         <Duration value="15.1"/>
         <Period value="0.25"/>
         <InitialEffect value="BileDuctsDamage2"/>
@@ -9445,6 +9445,7 @@
         <Requirements value="AceBehaviorRequirement"/>
         <Modification>
             <DamageDealtFraction index="Ranged" value="0.1"/>
+            <DamageDealtFraction index="Splash" value="0.1"/>
             <VitalMaxFractionArray index="Life" value="0.15"/>
             <RateMultiplierArray index="Morph" value="2"/>
         </Modification>
@@ -9539,6 +9540,12 @@
                 <Cooldown Link="Behavior/KerriganBanelingTimedLife2"/>
             </Cost>
         </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ZagaraLeash">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Period value="1"/>
+        <PeriodicEffect value="ZagaraLeashOrder"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="LeviathanDies">
         <InfoFlags index="Hidden" value="1"/>
@@ -9880,7 +9887,7 @@
         <DisplayDuration index="Ally" value="1"/>
         <DisplayDuration index="Neutral" value="1"/>
         <DisplayDuration index="Enemy" value="1"/>
-        <Duration value="5"/>
+        <Duration value="10"/>
         <Modification AttackSpeedMultiplier="1.1">
             <DamageDealtFraction index="Melee" value="0.1"/>
             <DamageDealtFraction index="Ranged" value="0.1"/>
@@ -9978,6 +9985,24 @@
         <InfoIcon value="Assets\Textures\btn-command-returncargo.dds"/>
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
         <Duration value="90"/>
+        <DamageResponse>
+            <Cost>
+                <Charge Link="Behavior/WarbotFate"/>
+                <Cooldown Link="Behavior/WarbotFate"/>
+            </Cost>
+        </DamageResponse>
+        <DisplayDuration index="Self" value="0"/>
+        <DisplayDuration index="Ally" value="0"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="TimedLife60" parent="TimedLife">
+        <Alignment value="Negative"/>
+        <Cost>
+            <Charge Link="Behavior/WarbotFate"/>
+            <Cooldown Link="Behavior/WarbotFate"/>
+        </Cost>
+        <InfoIcon value="Assets\Textures\btn-command-returncargo.dds"/>
+        <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
+        <Duration value="60"/>
         <DamageResponse>
             <Cost>
                 <Charge Link="Behavior/WarbotFate"/>
@@ -10372,8 +10397,8 @@
         <DisplayDuration index="Enemy" value="1"/>
         <Duration value="2"/>
         <Modification>
-            <DamageDealtFraction index="Ranged" value="2"/>
-            <DamageDealtFraction index="Splash" value="2"/>
+            <DamageDealtFraction index="Ranged" value="0.5"/>
+            <DamageDealtFraction index="Splash" value="0.5"/>
         </Modification>
         <DamageResponse ModifyFraction="0.3">
             <Cost>
@@ -10400,12 +10425,12 @@
         <DisplayDuration index="Neutral" value="1"/>
         <DisplayDuration index="Enemy" value="1"/>
         <Duration value="8"/>
-        <Modification AttackSpeedMultiplier="2" LifeArmorMultiplier="4">
-            <DamageDealtFraction index="Spell" value="2"/>
-            <DamageDealtFraction index="Melee" value="2"/>
-            <DamageDealtFraction index="Ranged" value="2"/>
-            <DamageDealtFraction index="Splash" value="2"/>
-            <DamageDealtFraction index="NoProc" value="2"/>
+        <Modification AttackSpeedMultiplier="1.5" LifeArmorMultiplier="4">
+            <DamageDealtFraction index="Spell" value="0.5"/>
+            <DamageDealtFraction index="Melee" value="0.5"/>
+            <DamageDealtFraction index="Ranged" value="0.5"/>
+            <DamageDealtFraction index="Splash" value="0.5"/>
+            <DamageDealtFraction index="NoProc" value="0.5"/>
             <VitalRegenMultiplier index="Life" value="2"/>
             <VitalRegenMultiplier index="Shields" value="2"/>
             <VitalRegenMultiplier index="Energy" value="2"/>
@@ -10434,7 +10459,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.571"/>
-        <InitialEffect value="KarassPsiStormDamageInitial222"/>
+        <InitialEffect value="KarassPsiStormDamage224"/>
         <RefreshEffect value="KarassPsiStormDamageReference224"/>
         <PeriodicEffect value="KarassPsiStormDamage224"/>
         <RemoveValidatorArray value="CasterNotDead"/>
@@ -10463,7 +10488,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.5"/>
-        <InitialEffect value="PsiStormDamageInitial22"/>
+        <InitialEffect value="PsiStormDamage22"/>
         <RefreshEffect value="KarassPsiStormDamageReference23"/>
         <PeriodicEffect value="PsiStormDamage22"/>
     </CBehaviorBuff>
@@ -10782,7 +10807,7 @@
         <DisplayDuration index="Enemy" value="1"/>
         <RemoveValidatorArray value="Shields50"/>
         <RemoveValidatorArray value="NotHidden"/>
-        <Period value="0.5"/>
+        <Period value="0.25"/>
         <PeriodicEffect value="ShieldBurnSet"/>
         <Modification AttackSpeedMultiplier="1.35"/>
         <DamageResponse>
@@ -10847,6 +10872,7 @@
         <InfoIcon value="Icons\Buttons\btn-phaseformB.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <MaxStackCount value="10"/>
+        <BuffFlags index="RefreshStack" value="1"/>
         <Duration value="10"/>
         <Modification AttackSpeedMultiplier="1.05"/>
     </CBehaviorBuff>
@@ -11275,9 +11301,10 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification>
-            <DamageDealtFraction index="Melee" value="0.2"/>
+            <DamageDealtFraction index="Melee" value="0"/>
             <LifeArmorBonus value="40"/>
             <VitalMaxFractionArray index="Life" value="0.3"/>
+            <DamageDealtFraction index="Ranged" value="0.2"/>
         </Modification>
         <DamageResponse>
             <Cost>
@@ -12242,6 +12269,7 @@
         <InfoIcon value="Assets\Textures\btn-progression-hornerhan-6-mirabuildtime.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Modification MoveSpeedMultiplier="2" AttackSpeedMultiplier="2">
+            <StateFlags index="SuppressRequirements" value="1"/>
             <RateMultiplierArray index="Charge" value="9999"/>
             <RateMultiplierArray index="Cooldown" value="9999"/>
             <RateMultiplierArray index="Morph" value="9999"/>
@@ -12303,11 +12331,11 @@
         <InfoIcon value="Assets\Textures\btn-ability-zerg-yagdra-aoe.dds"/>
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
         <MaxStackCount value="1000"/>
-        <MaxStackCountPerCaster value="1000"/>
+        <MaxStackCountPerCaster value="4"/>
         <TimeScaleSource Value="Global"/>
         <Duration value="3"/>
         <Period value="0.571"/>
-        <InitialEffect value="KarassPsiStormDamageInitial2223"/>
+        <InitialEffect value="KarassPsiStormDamage2252"/>
         <RefreshEffect value="KarassPsiStormDamageReference2242"/>
         <PeriodicEffect value="KarassPsiStormDamage2252"/>
     </CBehaviorBuff>
@@ -12945,14 +12973,16 @@
         <DisplayDuration index="Enemy" value="1"/>
         <Duration value="10"/>
         <Modification>
-            <DamageDealtFraction index="Spell" value="2"/>
-            <DamageDealtFraction index="Ranged" value="2"/>
-            <DamageDealtFraction index="Splash" value="2"/>
+            <DamageDealtFraction index="Spell" value="0.6"/>
+            <DamageDealtFraction index="Ranged" value="0.6"/>
+            <DamageDealtFraction index="Splash" value="0.6"/>
         </Modification>
         <Tooltip value="Button/Tooltip/VoidMeld"/>
         <DamageResponse ModifyFraction="0.6">
             <Chance value="1"/>
         </DamageResponse>
+        <Period value="0.0625"/>
+        <PeriodicEffect value="VoidMeldMU"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="ElectromagneticDisruption">
         <Alignment value="Negative"/>
@@ -13290,7 +13320,7 @@
         <Duration value="0.625"/>
         <Period value="0.4"/>
         <PeriodicEffect value="ExterminationModeS"/>
-        <MaxStackCount value="10"/>
+        <MaxStackCount value="3"/>
         <Tooltip value="Button/Tooltip/Scorchmarks"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="UltrasonicPulseStunHeroic">
@@ -13324,20 +13354,20 @@
         <RemoveValidatorArray value="ValientChargeTargetAttacked"/>
         <BuffFlags index="Channeling" value="1"/>
         <Duration value="3.5"/>
-        <FinalEffect value="ValiantChargeApplyDamage"/>
-        <ExpireEffect value="ValiantChargeApplyDamage"/>
+        <FinalEffect value="ValiantChargeFinalSet"/>
+        <ExpireEffect index="0" removed="1"/>
         <Modification MoveSpeedMultiplier="3"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="CrazedThreat">
         <Alignment value="Positive"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Duration value="6"/>
-        <Modification LifeArmorMultiplier="2.51">
-            <DamageDealtFraction index="Spell" value="0.5"/>
-            <DamageDealtFraction index="Melee" value="0.5"/>
-            <DamageDealtFraction index="Ranged" value="0.51"/>
-            <DamageDealtFraction index="Splash" value="0.5"/>
-            <DamageDealtFraction index="NoProc" value="0.5"/>
+        <Modification LifeArmorMultiplier="1" LifeArmorBonus="100">
+            <DamageDealtFraction index="Spell" value="0.25"/>
+            <DamageDealtFraction index="Melee" value="0.25"/>
+            <DamageDealtFraction index="Ranged" value="0.25"/>
+            <DamageDealtFraction index="Splash" value="0.25"/>
+            <DamageDealtFraction index="NoProc" value="0.25"/>
         </Modification>
         <InfoIcon value="Assets\Textures\btn-ability-neutral-ursadonleap.dds"/>
         <DisplayDuration index="Self" value="1"/>
@@ -13458,7 +13488,7 @@
         <Alignment value="Negative"/>
         <InfoIcon value="Icons\Buttons\btn-ability-terran-ultrasonicpulse-color.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <MaxStackCount value="20"/>
+        <MaxStackCount value="3"/>
         <Duration value="10"/>
         <Period value="0.25"/>
         <InitialEffect value="PsionicBurn"/>
@@ -13539,7 +13569,7 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <MaxStackCount value="5"/>
         <Duration value="60"/>
-        <Modification AttackSpeedMultiplier="1.1">
+        <Modification>
             <DamageTotalMultiplier index="Spell" value="0.2"/>
             <DamageTotalMultiplier index="Melee" value="0.2"/>
         </Modification>
@@ -13805,6 +13835,7 @@
         <Requirements value="AceBehaviorRequirement"/>
         <Modification>
             <DamageDealtFraction index="Spell" value="0.2"/>
+            <DamageDealtFraction index="Splash" value="0.2"/>
             <VitalMaxFractionArray index="Life" value="0.35"/>
             <VitalRegenArray index="Energy" value="10"/>
         </Modification>
@@ -13990,6 +14021,7 @@
         <Modification WeaponRange="1">
             <DamageDealtFraction index="Melee" value="0.3"/>
             <VitalRegenArray index="Energy" value="10"/>
+            <DamageDealtFraction index="Ranged" value="0.3"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="EvolvedRavager">
@@ -14275,12 +14307,6 @@
         <DisplayDuration index="Self" value="1"/>
         <DisplayDuration index="Ally" value="1"/>
         <Duration value="5"/>
-        <Modification AttackSpeedMultiplier="0.33" WeaponRange="10">
-            <DamageDealtFraction index="Spell" value="5"/>
-            <DamageDealtFraction index="Melee" value="5"/>
-            <DamageDealtFraction index="Ranged" value="5"/>
-            <DamageDealtFraction index="Splash" value="5"/>
-        </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="BladeFlurry">
         <Alignment value="Positive"/>
@@ -15801,7 +15827,7 @@
         </Modification>
         <InfoIcon value="Icons\Buttons\btn-custom-terran-grenadelauncher.dds"/>
         <Alignment value="Positive"/>
-        <MaxStackCount value="20"/>
+        <MaxStackCount value="10"/>
         <Tooltip value="Button/Tooltip/PummelingForce"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="TemporalRiftUnit2" parent="TemporalRiftUnit">
@@ -15861,8 +15887,9 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification WeaponRange="1">
-            <DamageDealtFraction index="Ranged" value="0.3"/>
+            <DamageDealtFraction index="Ranged" value="0"/>
             <VitalMaxFractionArray index="Life" value="0.25"/>
+            <DamageDealtFraction index="Melee" value="0.3"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="UpgradedLiberator">
@@ -15967,11 +15994,11 @@
         <InfoIcon value="Icons\Buttons\btn-ability-protoss-psistorm-greater-color.dds"/>
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
         <MaxStackCount value="10"/>
-        <MaxStackCountPerCaster value="10"/>
+        <MaxStackCountPerCaster value="5"/>
         <TimeScaleSource Value="Global"/>
         <Duration value="1.1"/>
         <Period value="0.25"/>
-        <InitialEffect value="PsionicDischargeStormDamageInitial"/>
+        <InitialEffect value="ConcentratedStormSet"/>
         <RefreshEffect value="KarassPsiStormDamageReference222"/>
         <PeriodicEffect value="ConcentratedStormSet"/>
         <InfoFlags index="Hidden" value="1"/>
@@ -16018,7 +16045,7 @@
         <InfoIcon value="Icons\Buttons\btn-ability-protoss-psistorm-greater-color.dds"/>
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
         <MaxStackCount value="10"/>
-        <MaxStackCountPerCaster value="10"/>
+        <MaxStackCountPerCaster value="5"/>
         <TimeScaleSource Value="Global"/>
         <Duration value="1.1"/>
         <Period value="0.25"/>
@@ -16157,7 +16184,7 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <RemoveValidatorArray value="Shields50"/>
         <RemoveValidatorArray value="NotHidden"/>
-        <Period value="0.5"/>
+        <Period value="0.25"/>
         <PeriodicEffect value="ShieldBurnSet"/>
         <Alignment value="Positive"/>
         <DisplayDuration index="Self" value="1"/>
@@ -16287,13 +16314,6 @@
             <Chance value="1"/>
         </DamageResponse>
         <TimeScaleSource Value="Unknown"/>
-            <Modification XPMultiplier="1">
-            <VitalRegenArray index="Life" value="0"/>
-            <VitalRegenArray index="Shields" value="0"/>
-            <VitalRegenArray index="Energy" value="0"/>
-            <RateMultiplierArray index="Cooldown" value="1"/>
-            <RateMultiplierArray index="Charge" value="1"/>
-        </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="DamageReductionProtoss">
         <Tooltip value=""/>
@@ -16310,13 +16330,6 @@
             </Cost>
         </DamageResponse>
         <TimeScaleSource Value="Unknown"/>
-            <Modification XPMultiplier="1">
-            <VitalRegenArray index="Life" value="0"/>
-            <VitalRegenArray index="Shields" value="0"/>
-            <VitalRegenArray index="Energy" value="0"/>
-            <RateMultiplierArray index="Cooldown" value="1"/>
-            <RateMultiplierArray index="Charge" value="1"/>
-        </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="DarkTemplarShadowFury2">
         <InfoFlags index="Hidden" value="1"/>
@@ -16425,12 +16438,12 @@
         <InfoIcon value="Icons\Buttons\btn-ability-tychus-minigun.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <RemoveValidatorArray value="HaveExperimentalRocketLauncher"/>
-        <MaxStackCount value="100"/>
+        <MaxStackCount value="25"/>
         <Duration value="9"/>
         <Modification>
-            <DamageTotalMultiplier index="Ranged" value="0.1"/>
-            <DamageTotalMultiplier index="Splash" value="0.1"/>
-            <VitalRegenMultiplier index="Energy" value="-0.01"/>
+            <DamageTotalMultiplier index="Ranged" value="0.2"/>
+            <DamageTotalMultiplier index="Splash" value="0.2"/>
+            <VitalRegenMultiplier index="Energy" value="-0.04"/>
         </Modification>
         <Tooltip value="Button/Tooltip/ExperimentalRocketLauncher"/>
     </CBehaviorBuff>
@@ -16648,6 +16661,7 @@
         <InitialEffect value="ApplyQuantumWatcher"/>
         <Modification>
             <VitalMaxAdditiveMultiplierArray index="Energy" value="2"/>
+            <VitalRegenArray index="Energy" value="10"/>
         </Modification>
         <TimeScaleSource Value="Unknown"/>
         <Tooltip value="Button/Tooltip/QuantumField"/>
@@ -16817,7 +16831,7 @@
         <InfoFlags index="Hidden" value="1"/>
         <EditorCategories value="Race:Terran,AbilityorEffectType:Structures"/>
         <MaxStackCount value="5"/>
-        <Duration value="3"/>
+        <Duration value="1.5"/>
         <BuffFlags index="RefreshStack" value="1"/>
         <Modification>
             <DamageDealtFraction index="Spell" value="0">
@@ -16835,12 +16849,13 @@
             <DamageDealtFraction index="NoProc" value="0">
                 <AccumulatorArray value="MomentumCarrierExtra"/>
             </DamageDealtFraction>
-            <DamageTotalMultiplier index="Spell" value="0.05"/>
-            <DamageTotalMultiplier index="Melee" value="0.05"/>
-            <DamageTotalMultiplier index="Ranged" value="0.05"/>
-            <DamageTotalMultiplier index="Splash" value="0.05"/>
-            <DamageTotalMultiplier index="NoProc" value="0.05"/>
+            <DamageTotalMultiplier index="Spell" value="0.1"/>
+            <DamageTotalMultiplier index="Melee" value="0.1"/>
+            <DamageTotalMultiplier index="Ranged" value="0.1"/>
+            <DamageTotalMultiplier index="Splash" value="0.1"/>
+            <DamageTotalMultiplier index="NoProc" value="0.1"/>
         </Modification>
+        <DisableValidatorArray value="SourceIsMoving"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="SoulAbsorption2">
         <InfoFlags index="Hidden" value="1"/>
@@ -16903,9 +16918,9 @@
             <DamageDealtFraction index="Splash" value="0">
                 <AccumulatorArray value="StaticCarrierExtra"/>
             </DamageDealtFraction>
-            <DamageTotalMultiplier index="Melee" value="0.01"/>
-            <DamageTotalMultiplier index="Ranged" value="0.01"/>
-            <DamageTotalMultiplier index="Splash" value="0.01"/>
+            <DamageTotalMultiplier index="Melee" value="0.05"/>
+            <DamageTotalMultiplier index="Ranged" value="0.05"/>
+            <DamageTotalMultiplier index="Splash" value="0.05"/>
             <VitalRegenArray index="Life" value="2"/>
             <VitalRegenArray index="Shields" value="2"/>
         </Modification>
@@ -16991,12 +17006,6 @@
         <InfoIcon value="Assets\Textures\btn-upgrade-swann-improvedburstlaser.dds"/>
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
         <Duration value="5"/>
-        <Modification AttackSpeedMultiplier="0.33" WeaponRange="20">
-            <DamageDealtFraction index="Spell" value="2"/>
-            <DamageDealtFraction index="Melee" value="2"/>
-            <DamageDealtFraction index="Ranged" value="2"/>
-            <DamageDealtFraction index="Splash" value="2"/>
-        </Modification>
         <DisplayDuration index="Self" value="1"/>
         <DisplayDuration index="Ally" value="1"/>
         <DisplayDuration index="Neutral" value="1"/>
@@ -17022,13 +17031,6 @@
         <DamageResponse>
             <Chance value="1"/>
         </DamageResponse>
-            <Modification XPMultiplier="1">
-            <VitalRegenArray index="Life" value="0"/>
-            <VitalRegenArray index="Shields" value="0"/>
-            <VitalRegenArray index="Energy" value="0"/>
-            <RateMultiplierArray index="Cooldown" value="1"/>
-            <RateMultiplierArray index="Charge" value="1"/>
-        </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="TimeLord">
         <InfoIcon value="Icons\Buffs (New)\btn-buffs-5-Time-Lord.dds"/>
@@ -17174,7 +17176,7 @@
         <Alignment value="Negative"/>
         <InfoIcon value="Icons\Buttons\btn-ability-zerg-ramstructures.dds"/>
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
-        <Duration value="2"/>
+        <Duration value="4"/>
         <DamageResponse ModifyFraction="1.1">
             <Chance value="1"/>
         </DamageResponse>
@@ -17461,11 +17463,11 @@
         <InfoIcon value="Icons\Buttons\btn-ability-protoss-psistorm-greater-color.dds"/>
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
         <MaxStackCount value="1000"/>
-        <MaxStackCountPerCaster value="1000"/>
+        <MaxStackCountPerCaster value="5"/>
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.571"/>
-        <InitialEffect value="KarassPsiStormDamageInitial22"/>
+        <InitialEffect value="KarassPsiStormDamage22"/>
         <RefreshEffect value="KarassPsiStormDamageReference22"/>
         <PeriodicEffect value="KarassPsiStormDamage22"/>
         <InfoFlags index="Hidden" value="1"/>
@@ -17739,7 +17741,7 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="30"/>
         <Period value="0.5"/>
-        <InitialEffect value="PsionicInsectsDamageInitial"/>
+        <InitialEffect value="PsionicInsectsDamage"/>
         <PeriodicEffect value="PsionicInsectsDamage"/>
         <RemoveValidatorArray value="TargetNotDead"/>
         <RemoveValidatorArray value="Life10Greater"/>
@@ -17832,7 +17834,7 @@
         <FinalEffect value="StasisShieldMU"/>
         <Modification>
             <ModifyFlags index="DisableWeapons" value="1"/>
-            <ModifyFlags index="SuppressMoving" value="1"/>
+            <ModifyFlags index="SuppressMoving" value="0"/>
             <StateFlags index="Invulnerable" value="1"/>
         </Modification>
         <Tooltip value="Button/Tooltip/StasisShield"/>
@@ -17857,7 +17859,7 @@
     <CBehaviorBuff id="StolenEssence">
         <InfoIcon value="Icons\Buttons\btn-ability-zerg-consumeessence-hots.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <MaxStackCount value="15"/>
+        <MaxStackCount value="8"/>
         <Duration value="6"/>
         <Modification AttackSpeedMultiplier="1.02">
             <DamageDealtFraction index="Spell" value="0.05"/>
@@ -17871,11 +17873,12 @@
         </Modification>
         <Alignment value="Positive"/>
         <Tooltip value="Button/Tooltip/StolenEssence"/>
+        <BuffFlags index="RefreshStack" value="1"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="StolenEssencePF">
         <InfoIcon value="Icons\Buttons\btn-ability-zerg-consumeessence-hots.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <MaxStackCount value="15"/>
+        <MaxStackCount value="8"/>
         <Duration value="6"/>
         <Modification AttackSpeedMultiplier="1.04">
             <DamageDealtFraction index="Spell" value="0.04"/>
@@ -17889,6 +17892,7 @@
         </Modification>
         <Tooltip value="Button/Tooltip/PerfectedStolenEssence"/>
         <Alignment value="Positive"/>
+        <BuffFlags index="RefreshStack" value="1"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="EntrenchedDefense2">
         <Alignment value="Positive"/>
@@ -17979,7 +17983,6 @@
         <InfoFlags index="Hidden" value="1"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Modification>
-            <StateFlags index="Invulnerable" value="1"/>
             <StateFlags index="SuppressCollision" value="1"/>
             <DeathResponse>
                 <Cost>
@@ -17988,7 +17991,7 @@
                 </Cost>
             </DeathResponse>
         </Modification>
-        <DamageResponse ModifyFraction="0.8">
+        <DamageResponse ModifyFraction="0.1">
             <Chance value="1"/>
             <Cost>
                 <Charge Link="Behavior/MaarDisableAbilities"/>
@@ -18268,8 +18271,9 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification MoveSpeedBonus="0.5">
-            <DamageDealtFraction index="Melee" value="0.2"/>
+            <DamageDealtFraction index="Melee" value="0"/>
             <VitalMaxFractionArray index="Life" value="0.25"/>
+            <DamageDealtFraction index="Ranged" value="0.2"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="AscendantWarpPrism">
@@ -18650,7 +18654,7 @@
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
         <Duration value="1.5"/>
         <Modification MoveSpeedMultiplier="0.33" AttackSpeedMultiplier="0.33"/>
-        <DamageResponse ModifyFraction="1.5">
+        <DamageResponse ModifyFraction="1.15">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
@@ -18789,20 +18793,20 @@
         <DisplayDuration index="Ally" value="1"/>
         <Duration value="10"/>
     </CBehaviorBuff>
-    <CBehaviorBuff id="ToTheShadows">
+    <CBehaviorBuff id="ShadowShield2">
+        <Tooltip value="Button/Tooltip/ShadowShield2"/>
         <Alignment value="Positive"/>
         <InfoIcon value="Icons\Buttons\btn-ability-protoss-permanentlycloaked-stalker-color.dds"/>
         <EditorCategories value="AbilityorEffectType:Units,Race:Terran"/>
+        <DisplayDuration index="Self" value="1"/>
+        <DisplayDuration index="Ally" value="1"/>
+        <DisplayDuration index="Neutral" value="1"/>
+        <DisplayDuration index="Enemy" value="1"/>
         <TimeScaleSource Value="Global"/>
         <Duration value="20"/>
         <Modification>
             <StateFlags index="Invulnerable" value="1"/>
         </Modification>
-        <DisplayDuration index="Self" value="1"/>
-        <DisplayDuration index="Ally" value="1"/>
-        <DisplayDuration index="Neutral" value="1"/>
-        <DisplayDuration index="Enemy" value="1"/>
-        <Tooltip value="Button/Tooltip/ToTheShadows"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="Evasion30">
         <Alignment value="Positive"/>
@@ -18937,7 +18941,7 @@
         <InfoIcon value="Assets\Textures\talent-vorazun-level07-improvedshieldregeneration.dds"/>
         <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
         <MaxStackCount value="1000"/>
-        <MaxStackCountPerCaster value="1000"/>
+        <MaxStackCountPerCaster value="5"/>
         <TimeScaleSource Value="Global"/>
         <Duration value="0.4"/>
         <Period value="0.2"/>
@@ -19579,8 +19583,9 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification MoveSpeedBonus="0.25">
-            <DamageDealtFraction index="Melee" value="0.15"/>
+            <DamageDealtFraction index="Melee" value="0"/>
             <VitalMaxFractionArray index="Life" value="0.2"/>
+            <DamageDealtFraction index="Ranged" value="0.15"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="UpgradedViking">
@@ -20167,6 +20172,20 @@
         </DamageResponse>
         <BuffFlags index="RefreshStack" value="1"/>
     </CBehaviorBuff>
+    <CBehaviorBuff id="GuardianShieldBubble2">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <Duration value="0.6"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RiftShieldBubble">
+        <Alignment value="Positive"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
+        <BuffFlags index="RefreshStack" value="1"/>
+        <Duration value="0.6"/>
+    </CBehaviorBuff>
     <CBehaviorBuff id="MaximumExperienceDummy">
         <InfoIcon value="Icons\Buffs (New)\btn-buffs-u-Maximum-Experience.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
@@ -20177,7 +20196,7 @@
         <Alignment value="Positive"/>
         <InfoIcon value="Assets\Textures\btn-ability-protoss-hardenedshields-color.dds"/>
         <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
-        <Duration value="0.856"/>
+        <Duration value="0.8125"/>
         <DamageResponse ModifyFraction="0">
             <Chance value="1"/>
         </DamageResponse>
@@ -20320,11 +20339,11 @@
         <TimeScaleSource Value="Global"/>
         <Duration value="0.6665"/>
         <Period value="0.571"/>
-        <InitialEffect value="PsiStormDamageInitial2"/>
+        <InitialEffect value="PsiStormDamage2"/>
         <RefreshEffect value="KarassPsiStormDamageReference2"/>
         <PeriodicEffect value="PsiStormDamage2"/>
         <MaxStackCount value="1000"/>
-        <MaxStackCountPerCaster value="1000"/>
+        <MaxStackCountPerCaster value="7"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="KerriganBanelingTimedLife2" parent="TimedLife">
         <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
@@ -20493,7 +20512,7 @@
             <DamageDealtFraction index="Ranged" value="-0.1"/>
             <DamageDealtFraction index="Splash" value="-0.1"/>
         </Modification>
-        <Duration value="16"/>
+        <Duration value="8"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="PurifierPlanetCracker2">
         <InfoFlags index="Hidden" value="1"/>
@@ -20602,9 +20621,10 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification>
-            <DamageDealtFraction index="Melee" value="0.15"/>
+            <DamageDealtFraction index="Melee" value="0"/>
             <LifeArmorBonus value="20"/>
             <VitalMaxFractionArray index="Life" value="0.2"/>
+            <DamageDealtFraction index="Ranged" value="0.15"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="UpgradedHellion">
@@ -20623,8 +20643,9 @@
         <EditorCategories value="AbilityorEffectType:Units"/>
         <Requirements value="AceBehaviorRequirement"/>
         <Modification MoveSpeedBonus="0.5">
-            <DamageDealtFraction index="Melee" value="0.3"/>
+            <DamageDealtFraction index="Melee" value="0"/>
             <RateMultiplierArray index="Morph" value="2"/>
+            <DamageDealtFraction index="Ranged" value="0.3"/>
         </Modification>
     </CBehaviorBuff>
     <CBehaviorBuff id="UpgradedMarine">
@@ -20982,10 +21003,9 @@
         </Cost>
         <InfoIcon value="Icons\Buttons\btn-ability-terran-irradiate-color.dds"/>
         <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
-        <MaxStackCount value="25"/>
-        <MaxStackCountPerCaster value="25"/>
+        <MaxStackCount value="5"/>
+        <MaxStackCountPerCaster value="5"/>
         <Duration value="15.1"/>
-        <Period value="0.5"/>
         <PeriodicEffect value="IrradiateSearchArea2"/>
         <DamageResponse>
             <Cost>
@@ -21909,6 +21929,16 @@
             <StateFlags index="Unstoppable" value="1"/>
         </Modification>
     </CBehaviorBuff>
+    <CBehaviorBuff id="RampartColossusSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="RampartColossusSplit"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningUniversal"/>
+    </CBehaviorBuff>
     <CBehaviorBuff id="SpawnInfestedCivilian3">
         <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
@@ -22210,6 +22240,7 @@
         <Modification>
             <DeathResponse Chance="1" Effect="SuperiorKerrigan"/>
         </Modification>
+        <Requirements value="Difficulty2"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="SpawnMotherlisk">
         <InfoFlags index="Hidden" value="1"/>
@@ -22900,7 +22931,7 @@
             <DamageDealtFraction index="NoProc" value="-0.25"/>
         </Modification>
         <InfoIcon value="Assets\Textures\btn-ability-zerg-fungalgrowth-color.dds"/>
-        <MaxStackCount value="100"/>
+        <MaxStackCount value="5"/>
     </CBehaviorBuff>
     <CBehaviorBuff id="FungalGrowthMovement2">
         <Alignment value="Negative"/>
@@ -24163,99 +24194,88 @@
     <CBehaviorBuff id="BossArmorFinal">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorT0">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorT1">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorT2">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorP1">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorT3">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorP2">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorSecret">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorHybrid">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorBrute">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
     <CBehaviorBuff id="BossArmorVoid">
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <InfoFlags index="Hidden" value="1"/>
-        <EditorCategories value="Race:Neutral,AbilityorEffectType:Units"/>
         <Alignment value="Positive"/>
-        <DamageResponse Minimum="1" ModifyFraction="1">
+        <DamageResponse Minimum="1">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
@@ -24265,7 +24285,7 @@
         <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <TimeScaleSource Value="Unknown"/>
-        <DamageResponse ModifyFraction="1">
+        <DamageResponse>
             <Chance value="1"/>
             <Cost>
                 <Charge Link="Behavior/HardArmor"/>
@@ -24279,7 +24299,7 @@
         <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <TimeScaleSource Value="Unknown"/>
-        <DamageResponse ModifyFraction="1">
+        <DamageResponse>
             <Chance value="1"/>
             <Cost>
                 <Charge Link="Behavior/HardArmor"/>
@@ -24371,13 +24391,29 @@
             </Cost>
         </DamageResponse>
     </CBehaviorBuff>
+    <CBehaviorBuff id="BossApex">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <DamageResponse ModifyFraction="0.690066">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BossZenith">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <DamageResponse ModifyFraction="0.690066">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
     <CBehaviorBuff id="BossFortitudeLenkus">
         <Alignment value="Negative"/>
         <InfoFlags index="Hidden" value="1"/>
         <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <TimeScaleSource Value="Unknown"/>
-        <DamageResponse ModifyFraction="0.4">
+        <DamageResponse ModifyFraction="0.444444">
             <Chance value="1"/>
             <Cost>
                 <Charge Link="Behavior/HardArmor"/>
@@ -24391,7 +24427,7 @@
         <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <TimeScaleSource Value="Unknown"/>
-        <DamageResponse ModifyFraction="0.6">
+        <DamageResponse ModifyFraction="0.666667">
             <Chance value="1"/>
             <Cost>
                 <Charge Link="Behavior/HardArmor"/>
@@ -24413,7 +24449,7 @@
         <Alignment value="Positive"/>
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <DamageResponse Minimum="1" ModifyFraction="0.8">
+        <DamageResponse Minimum="1" ModifyFraction="0.690066">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
@@ -24422,7 +24458,7 @@
         <Alignment value="Positive"/>
         <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
-        <DamageResponse Minimum="1" ModifyFraction="0.94">
+        <DamageResponse Minimum="1" ModifyFraction="0.746032">
             <Chance value="1"/>
         </DamageResponse>
     </CBehaviorBuff>
@@ -24446,6 +24482,76 @@
         <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
         <EditorCategories value="AbilityorEffectType:Units"/>
         <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.666667">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EliteFortitude0">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse>
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EliteFortitude1">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.9">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EliteFortitude2">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.8">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EliteFortitude3">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.7">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EliteFortitude4">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
         <DamageResponse ModifyFraction="0.6">
             <Chance value="1"/>
             <Cost>
@@ -24454,4 +24560,616 @@
             </Cost>
         </DamageResponse>
     </CBehaviorBuff>
+    <CBehaviorBuff id="EliteFortitude5">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.5">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="EliteFortitude6">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.3164">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MiniFortitude0">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse>
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MiniFortitude1">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.9">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MiniFortitude2">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.8">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MiniFortitude3">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.7">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MiniFortitude4">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.6">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MiniFortitude5">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.5">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="MiniFortitude6">
+        <Alignment value="Negative"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-progression-mengsk-08-basicroyalguardupgradecache.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <TimeScaleSource Value="Unknown"/>
+        <DamageResponse ModifyFraction="0.4">
+            <Chance value="1"/>
+            <Cost>
+                <Charge Link="Behavior/HardArmor"/>
+                <Cooldown Link="Behavior/HardArmor"/>
+            </Cost>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BonusEventAttacked">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-ability-slaynelemental-solaritecocoon.dds"/>
+        <EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/>
+        <DisableValidatorArray value="Attackedfor2Seconds"/>
+        <Period value="1"/>
+        <PeriodicEffect value="BonusEventActiveAB"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BonusEventActive">
+        <InfoFlags index="Hidden" value="1"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnHatcheryDrones">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="HatcheryDrones"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnHatcheryBroodDrones">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Requirements value="Difficulty3"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="HatcheryBroodDrones"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnLairDrones">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="LairDrones"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnLairBroodDrones">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Requirements value="Difficulty3"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="LairBroodDrones"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnScarabs">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Requirements value="Difficulty4"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="EvolutionScarabs"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnBloatMaggots">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="TumorBloatMaggots"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnStructureSwarmlings">
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="StructureSwarmlings"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="DroneSeekMineralsBuff">
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <InfoFlags index="Hidden" value="1"/>
+        <InitialEffect value="DroneSeekMinerals"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RavenousSwarmbroodPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="3"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PutridBurrowerPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="3.4443"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpinebristleHydraliskPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="3.4443"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ShriekingScourgewingPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="3.4443"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="CalcifiedBroodtyrantPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="3.7827"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="ChitinousBehemothPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="3.7827"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="BiliousAberrantPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="3.7827"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="TranscendentHybridPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="4.1516"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="InfestedGargantuanBeastPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="4"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="RampartColossusPower">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-sellzergbiosamples.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <Modification>
+            <DamageDealtFraction index="Spell" value="1.5"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRavenousSwarmbroodCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnRavenousSwarmbroodSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRavenousSwarmbroodOnDeath" parent="SpawnZergling3">
+        <Modification>
+            <DeathResponse Effect="SpawnRavenousSwarmbroodDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnPutridBurrowerCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnPutridBurrowerSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnPutridBurrowerOnDeath" parent="SpawnMiserableRoach">
+        <Modification>
+            <DeathResponse Effect="SpawnPutridBurrowerDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnSpinebristleHydraliskCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnSpinebristleHydraliskSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnSpinebristleHydraliskOnDeath" parent="SpawnSneakyNinja">
+        <Modification>
+            <DeathResponse Effect="SpawnSpinebristleHydraliskDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnShriekingScourgewingCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnShriekingScourgewingSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnShriekingScourgewingOnDeath" parent="SpawnNoisomeMutalisk">
+        <Modification>
+            <DeathResponse Effect="SpawnShriekingScourgewingDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnCalcifiedBroodtyrantCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnCalcifiedBroodtyrantSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnCalcifiedBroodtyrantOnDeath" parent="SpawnSpotter">
+        <Modification>
+            <DeathResponse Effect="SpawnCalcifiedBroodtyrantDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnChitinousBehemothCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnChitinousBehemothSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnChitinousBehemothOnDeath" parent="SpawnFanaticalisk">
+        <Modification>
+            <DeathResponse Effect="SpawnChitinousBehemothDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnBiliousAberrantCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnBiliousAberrantSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnBiliousAberrantOnDeath" parent="SpawnGrotesqueLarva">
+        <Modification>
+            <DeathResponse Effect="SpawnBiliousAberrantDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnTranscendentHybridCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnTranscendentHybridSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnTranscendentHybridOnDeath" parent="SpawnHybridReaver2">
+        <Modification>
+            <DeathResponse Effect="SpawnTranscendentHybridDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnInfestedGargantuanBeastCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnInfestedGargantuanBeastSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnInfestedGargantuanBeastOnDeath" parent="SpawnInfestedPsychopath">
+        <Modification>
+            <DeathResponse Effect="SpawnInfestedGargantuanBeastDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRampartColossusCycle">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Period value="20"/>
+        <PeriodicEffect value="SpawnRampartColossusSet"/>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRampartColossusOnDeath" parent="SpawnSuperInfestedGiant">
+        <Modification>
+            <DeathResponse Effect="SpawnRampartColossusDeathSet"/>
+        </Modification>
+        <Requirements value="HaveNoSpawningDifficulty4"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRavenousSwarmbroodSuperCycle" parent="SpawnRavenousSwarmbroodCycle">
+        <PeriodicEffect value="SpawnRavenousSwarmbroodSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRavenousSwarmbroodSuperOnDeath" parent="SpawnRavenousSwarmbroodOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnRavenousSwarmbroodSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnPutridBurrowerSuperCycle" parent="SpawnPutridBurrowerCycle">
+        <PeriodicEffect value="SpawnPutridBurrowerSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnPutridBurrowerSuperOnDeath" parent="SpawnPutridBurrowerOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnPutridBurrowerSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnSpinebristleHydraliskSuperCycle" parent="SpawnSpinebristleHydraliskCycle">
+        <PeriodicEffect value="SpawnSpinebristleHydraliskSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnSpinebristleHydraliskSuperOnDeath" parent="SpawnSpinebristleHydraliskOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnSpinebristleHydraliskSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnShriekingScourgewingSuperCycle" parent="SpawnShriekingScourgewingCycle">
+        <PeriodicEffect value="SpawnShriekingScourgewingSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnShriekingScourgewingSuperOnDeath" parent="SpawnShriekingScourgewingOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnShriekingScourgewingSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnCalcifiedBroodtyrantSuperCycle" parent="SpawnCalcifiedBroodtyrantCycle">
+        <PeriodicEffect value="SpawnCalcifiedBroodtyrantSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnCalcifiedBroodtyrantSuperOnDeath" parent="SpawnCalcifiedBroodtyrantOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnCalcifiedBroodtyrantSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnChitinousBehemothSuperCycle" parent="SpawnChitinousBehemothCycle">
+        <PeriodicEffect value="SpawnChitinousBehemothSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnChitinousBehemothSuperOnDeath" parent="SpawnChitinousBehemothOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnChitinousBehemothSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnBiliousAberrantSuperCycle" parent="SpawnBiliousAberrantCycle">
+        <PeriodicEffect value="SpawnBiliousAberrantSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnBiliousAberrantSuperOnDeath" parent="SpawnBiliousAberrantOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnBiliousAberrantSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRampartColossusSuperCycle" parent="SpawnRampartColossusCycle">
+        <PeriodicEffect value="SpawnRampartColossusSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRampartColossusSuperOnDeath" parent="SpawnRampartColossusOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnRampartColossusSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnInfestedGargantuanBeastSuperCycle" parent="SpawnInfestedGargantuanBeastCycle">
+        <PeriodicEffect value="SpawnInfestedGargantuanBeastSuperSet"/>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnInfestedGargantuanBeastSuperOnDeath" parent="SpawnInfestedGargantuanBeastOnDeath">
+        <Modification>
+            <DeathResponse Effect="SpawnInfestedGargantuanBeastSuperDeathSet"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PinnacleZenith">
+        <InfoFlags index="Hidden" value="1"/>
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <DamageResponse Minimum="1" ModifyFraction="0.690066">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnChitinousBehemothSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="ChitinousBehemothSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnPutridBurrowerSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="PutridBurrowerSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnSpinebristleHydraliskSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="SpinebristleHydraliskSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnShriekingScourgewingSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="ShriekingScourgewingSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnTranscendentHybridSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="TranscendentHybridSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnCalcifiedBroodtyrantSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="CalcifiedBroodtyrantSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnRavenousSwarmbroodSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="RavenousSwarmbroodSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="SpawnBiliousAberrantSplit">
+        <InfoFlags index="Hidden" value="1"/>
+        <InfoIcon value="Assets\Textures\btn-tips-defierbones.dds"/>
+        <EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/>
+        <BuffFlags index="DisableWhileUnderConstruction" value="1"/>
+        <Modification>
+            <DeathResponse Chance="1" Effect="BiliousAberrantSplit"/>
+        </Modification>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="PinnacleRush">
+        <InfoFlags index="Hidden" value="1"/>
+        <Alignment value="Positive"/>
+        <InfoIcon value="Assets\Textures\btn-tips-missioncase.dds"/>
+        <EditorCategories value="AbilityorEffectType:Units"/>
+        <DamageResponse Minimum="1" ModifyFraction="0.666667">
+            <Chance value="1"/>
+        </DamageResponse>
+    </CBehaviorBuff>
+    <CBehaviorBuff id="LokiAllyMatrix"><Alignment value="Positive"/><InfoIcon value="Icons\Buttons\btn-ability-terran-defensivematrix-color.dds"/><EditorCategories value="Race:Terran,AbilityorEffectType:Units"/><Duration value="10"/><DamageResponse ModifyFraction="0" ModifyLimit="600"><Chance value="1"/></DamageResponse><Tooltip value="Button/Tooltip/DefensiveMatrix3"/></CBehaviorBuff>
+    <CBehaviorBuff id="LokiYamatoMark"><Alignment value="Negative"/><InfoIcon value="Assets\Textures\btn-upgrade-stetmann-lurkertunnelingburstrange.dds"/><EditorCategories value="Race:Terran,AbilityorEffectType:Units"/><Duration value="6"/><DamageResponse ModifyFraction="1.1"><Chance value="1"/></DamageResponse><Tooltip value="Button/Tooltip/LokiYamatoGun2"/></CBehaviorBuff>
+    <CBehaviorBuff id="CoeusPaint"><Alignment value="Negative"/><InfoIcon value="Assets\Textures\btn-upgrade-stetmann-lurkertunnelingburstrange.dds"/><EditorCategories value="Race:Terran,AbilityorEffectType:Units"/><BuffFlags index="RefreshStack" value="1"/><MaxStackCount value="10"/><Duration value="5"/><DamageResponse ModifyFraction="1.01"><Chance value="1"/></DamageResponse><Tooltip value="Button/Tooltip/CoeusPaint"/></CBehaviorBuff>
+    <CBehaviorBuff id="JupiterResonance"><Alignment value="Negative"/><InfoIcon value="Assets\Textures\btn-ability-terran-slow.dds"/><EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/><Duration value="3"/><Modification MoveSpeedMultiplier="0.7"/><Tooltip value="Button/Tooltip/HyperionYamatoGun3"/></CBehaviorBuff>
+    <CBehaviorBuff id="VorazunShadowMark"><Alignment value="Negative"/><InfoIcon value="Assets\Textures\btn-ability-protoss-voidarmor.dds"/><EditorCategories value="Race:Protoss,AbilityorEffectType:Units"/><Duration value="4"/><DamageResponse ModifyFraction="1.1"><Chance value="1"/></DamageResponse><Tooltip value="Button/Tooltip/VorazunShadowMark"/></CBehaviorBuff>
+    <CBehaviorBuff id="DeepTunnelTunneling"><EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/><InfoIcon value="Assets\Textures\btn-ability-zerg-deeptunnel.dds"/><Duration value="6"/><Tooltip value="Behavior/Tooltip/DeepTunnelTunneling"/><Modification><StateFlags index="Stun" value="1"/><StateFlags index="SuppressCollision" value="1"/></Modification></CBehaviorBuff>
+    <CBehaviorBuff id="SJHyperionBlinkWarp"><EditorCategories value="Race:Terran,AbilityorEffectType:Units"/><Duration value="6"/><Tooltip value="Behavior/Tooltip/SJHyperionBlinkWarp"/><Modification><StateFlags index="Stun" value="1"/><StateFlags index="SuppressCollision" value="1"/></Modification></CBehaviorBuff>
+    <CBehaviorBuff id="DeepTunnelTunneling2"><EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/><InfoIcon value="Assets\Textures\btn-ability-zerg-deeptunnel.dds"/><Duration value="6"/><Tooltip value="Behavior/Tooltip/DeepTunnelTunneling2"/><Modification><StateFlags index="Stun" value="1"/><StateFlags index="SuppressCollision" value="1"/></Modification></CBehaviorBuff>
+    <CBehaviorBuff id="DeepTunnelTunneling22"><EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/><InfoIcon value="Assets\Textures\btn-ability-zerg-deeptunnel.dds"/><Duration value="6"/><Tooltip value="Behavior/Tooltip/DeepTunnelTunneling22"/><Modification><StateFlags index="Stun" value="1"/><StateFlags index="SuppressCollision" value="1"/></Modification></CBehaviorBuff>
+    <CBehaviorBuff id="AnnihilatorShieldPlating"><Alignment value="Positive"/><InfoIcon value="Assets\Textures\btn-upgrade-protoss-fenix-dragoonsuit-platearmor.dds"/><EditorCategories value="AbilityorEffectType:Units"/><DisableValidatorArray value="hasShields"/><Tooltip value="Button/Tooltip/AnnihilatorShieldPlating"/><DamageResponse ModifyFraction="0.67"><Chance value="1"/><Cost><Charge Link="Behavior/HardArmor"/><Cooldown Link="Behavior/HardArmor"/></Cost></DamageResponse><TimeScaleSource Value="Unknown"/></CBehaviorBuff>
+    <CBehaviorBuff id="BlessingOfZerusAlly"><Alignment value="Positive"/><InfoIcon value="Assets\Textures\talent-kerrigan-level09-kerriganresearchbundle.dds"/><EditorCategories value="Race:Zerg,AbilityorEffectType:Units"/><Duration value="10"/><Modification AttackSpeedMultiplier="1.15"><DamageTotalMultiplier index="Spell" value="0.1"/><DamageTotalMultiplier index="Melee" value="0.1"/><DamageTotalMultiplier index="Ranged" value="0.1"/><DamageTotalMultiplier index="Splash" value="0.1"/><DamageTotalMultiplier index="NoProc" value="0.1"/></Modification><Tooltip value="Button/Tooltip/BlessingOfZerus"/></CBehaviorBuff>
 </Catalog>

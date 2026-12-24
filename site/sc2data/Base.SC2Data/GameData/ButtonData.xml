@@ -1377,6 +1377,7 @@
         <TooltipFlags index="ShowDuration" value="1"/>
         <Icon value="Icons\Buttons\btn-ability-protoss-plasmasurge-color.dds"/>
         <EditorCategories value="Race:Protoss"/>
+        <Tooltip value="Button/Tooltip/UniversalHeal"/>
     </CButton>
     <CButton id="LifeLeechTerran">
         <TooltipFlags index="ShowRange" value="1"/>
@@ -1483,7 +1484,8 @@
         <Icon value="Icons\Buttons\btn-ability-zerg-ramstructures.dds"/>
         <AlertIcon value="Icons\Buttons\btn-ability-zerg-ramstructures.dds"/>
         <EditorCategories value="Race:Zerg"/>
-    </CButton>    <CButton id="DeadlyBiteBoss">
+    </CButton>
+    <CButton id="DeadlyBiteBoss">
         <TooltipFlags index="ShowRange" value="1"/>
         <TooltipFlags index="ShowRadius" value="1"/>
         <TooltipFlags index="ShowDuration" value="1"/>
@@ -1491,7 +1493,6 @@
         <AlertIcon value="Icons\Buttons\btn-ability-zerg-ramstructures.dds"/>
         <EditorCategories value="Race:Zerg"/>
     </CButton>
-
     <CButton id="Transfusion232">
         <TooltipFlags index="ShowRange" value="1"/>
         <TooltipFlags index="ShowRadius" value="1"/>
@@ -2211,6 +2212,7 @@
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="SpawnLarva">
+        <Tooltip value="Button/Tooltip/Larva22"/>
         <Icon value="Assets\Textures\talent-zagara-level03-improvedinjectlarva.dds"/>
         <AlertIcon value="Assets\Textures\talent-zagara-level03-improvedinjectlarva.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -2449,6 +2451,7 @@
         <AlertIcon value="Assets\Textures\btn-ability-hornerhan-bomberplatform-napalm.dds"/>
     </CButton>
     <CButton id="CalldownMikeTyson">
+        <Tooltip value="Button/Tooltip/MikeTyson"/>
         <Icon value="Icons\Buttons\btn-unit-terran-miketyson.dds"/>
         <AlertIcon value="Icons\Buttons\btn-unit-terran-miketyson.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -2943,6 +2946,7 @@
         <HotkeyAlias value="CalldownObserver"/>
     </CButton>
     <CButton id="CalldownApocalisk">
+        <Tooltip value="Button/Tooltip/Apocalisk"/>
         <Icon value="Icons\Buttons\btn-unit-zerg-apocalisk.dds"/>
         <AlertIcon value="Icons\Buttons\btn-unit-zerg-apocalisk.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -3768,6 +3772,7 @@
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownCyclone">
+        <Tooltip value="Button/Tooltip/Cyclone2"/>
         <Icon value="Assets\Textures\btn-unit-terran-cyclone.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-cyclone.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -5083,7 +5088,7 @@
         <TooltipFlags index="ShowDuration" value="1"/>
         <Icon value="Assets\Textures\btn-upgrade-protoss-alarak-permanentcloak.dds"/>
         <AlertIcon value="Assets\Textures\btn-ability-terran-slow.dds"/>
-        <HotkeyAlias value="ToTheShadows"/>
+        <HotkeyAlias value="ShadowShield"/>
         <Universal value="1"/>
     </CButton>
     <CButton id="EverForward">
@@ -5382,6 +5387,7 @@
         <HotkeyAlias value="CalldownArchon"/>
     </CButton>
     <CButton id="CalldownStoneZealot">
+        <Tooltip value="Button/Tooltip/UStoneZealot"/>
         <Icon value="Icons\Buttons\btn-unit-protoss-stonezealot.dds"/>
         <AlertIcon value="Icons\Buttons\btn-unit-protoss-stonezealot.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -5447,7 +5453,7 @@
         <TooltipFlags index="ShowDuration" value="1"/>
         <Icon value="Icons\Buttons\btn-ability-protoss-permanentlycloaked-stalker-color.dds"/>
         <AlertIcon value="Assets\Textures\btn-ability-terran-slow.dds"/>
-        <HotkeyAlias value="ToTheShadows"/>
+        <HotkeyAlias value="ShadowShield"/>
         <Universal value="1"/>
     </CButton>
     <CButton id="VoidSurge">
@@ -5566,6 +5572,7 @@
         <HotkeyAlias value="PhoenixHallucination"/>
     </CButton>
     <CButton id="CalldownRavager">
+        <Tooltip value="Button/Tooltip/URavager"/>
         <Icon value="Assets\Textures\btn-unit-zerg-ravager.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-ravager.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -5929,6 +5936,7 @@
         <Universal value="1"/>
     </CButton>
     <CButton id="CalldownWarhoundUnit">
+        <Tooltip value="Button/Tooltip/UWarHound"/>
         <Icon value="Assets\Textures\btn-unit-terran-warhound.dds"/>
         <AlertIcon value="Assets\Textures\wireframe-terran-warhound.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -6431,6 +6439,7 @@
         <Icon value="Assets\Textures\btn-upgrade-protoss-researchgravitysling.dds"/>
     </CButton>
     <CButton id="CalldownJupiter">
+        <Tooltip value="Button/Tooltip/Jupiter"/>
         <Icon value="Assets\Textures\btn-unit-protoss-tempest-purifier.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-tempest.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -6615,6 +6624,7 @@
         <Icon value="Icons\Buttons\btn-lockdownmissile.dds"/>
     </CButton>
     <CButton id="CalldownAdept">
+        <Tooltip value="Button/Tooltip/WarpInAdept"/>
         <Icon value="Assets\Textures\btn-unit-protoss-adept-purifier.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-adept-purifier.dds"/>
         <Universal value="1"/>
@@ -6929,6 +6939,12 @@
         <AlertIcon value="Assets\Textures\btn-unit-zerg-roachlings.dds"/>
         <EditorCategories value="Race:Zerg"/>
     </CButton>
+    <CButton id="RoachlingInfestation">
+        <Icon value="Assets\Textures\btn-ability-zerg-dehaka-roach-glialreconstruction.dds"/>
+        <AlertIcon value="Assets\Textures\btn-ability-zerg-dehaka-roach-glialreconstruction.dds"/>
+        <EditorCategories value="Race:Zerg"/>
+        <HotkeyAlias value="RoachlingExplosion"/>
+    </CButton>
     <CButton id="DeadlyChallenge">
         <TooltipFlags index="ShowRange" value="1"/>
         <TooltipFlags index="ShowRadius" value="1"/>
@@ -7046,6 +7062,7 @@
         <TooltipFlags index="ShowDuration" value="1"/>
     </CButton>
     <CButton id="CalldownArbiter">
+        <Tooltip value="Button/Tooltip/Arbiter"/>
         <Icon value="Assets\Textures\btn-unit-protoss-arbiter.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-arbiter.dds"/>
         <HotkeyAlias value="Arbiter"/>
@@ -7181,6 +7198,7 @@
         <Universal value="1"/>
     </CButton>
     <CButton id="CalldownSentinel">
+        <Tooltip value="Button/Tooltip/SentinelHero"/>
         <Icon value="Assets\Textures\btn-unit-protoss-zealot-purifier.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-zealot.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -7226,6 +7244,7 @@
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownHERC">
+        <Tooltip value="Button/Tooltip/UHERC"/>
         <Icon value="Assets\Textures\btn-unit-terran-herc.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-herc.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -7321,11 +7340,11 @@
         <Icon value="Assets\Textures\btn-unit-protoss-archon.dds"/>
         <HotkeyAlias value="EvolvedRoach"/>
     </CButton>
-    <CButton id="AscendantWarpTowerUnsieged">
+    <CButton id="AscendantWarpTowerUnseiged">
         <Icon value="Assets\Textures\btn-building-protoss-gateway.dds"/>
         <HotkeyAlias value="EvolvedRoach"/>
     </CButton>
-    <CButton id="AscendantWarpTowerSieged">
+    <CButton id="AscendantWarpTowerSeiged">
         <Icon value="Assets\Textures\btn-building-protoss-warpgate.dds"/>
         <HotkeyAlias value="EvolvedRoach"/>
     </CButton>
@@ -7502,6 +7521,7 @@
         <HotkeyAlias value="Gateway"/>
     </CButton>
     <CButton id="HighTemplar2">
+        <Tooltip value="Button/Tooltip/UHighTemplar"/>
         <Icon value="Assets\Textures\btn-unit-protoss-hightemplar.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-hightemplar.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -7672,6 +7692,7 @@
         <Universal value="1"/>
     </CButton>
     <CButton id="Sentry2">
+        <Tooltip value="Button/Tooltip/USentry"/>
         <Icon value="Assets\Textures\btn-unit-protoss-sentry.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-sentry.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -7683,6 +7704,7 @@
         <TooltipFlags index="ShowRange" value="1"/>
     </CButton>
     <CButton id="Stalker2">
+        <Tooltip value="Button/Tooltip/UStalker"/>
         <Icon value="Assets\Textures\btn-unit-protoss-stalker.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-stalker.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -8267,7 +8289,7 @@
         <TooltipFlags index="ShowRadius" value="1"/>
         <TooltipFlags index="ShowDuration" value="1"/>
     </CButton>
-    <CButton id="ToTheShadows">
+    <CButton id="ShadowShield">
         <TooltipFlags index="ShowRange" value="1"/>
         <TooltipFlags index="ShowRadius" value="1"/>
         <TooltipFlags index="ShowDuration" value="1"/>
@@ -8453,6 +8475,7 @@
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="Zealot2">
+        <Tooltip value="Button/Tooltip/UZealot"/>
         <Icon value="Assets\Textures\btn-unit-protoss-zealot.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-zealot.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -8823,6 +8846,7 @@
         <AlertIcon value="Icons\Buffs (New)\btn-buffs-u-Ace.dds"/>
     </CButton>
     <CButton id="CalldownArchon">
+        <Tooltip value="Button/Tooltip/UArchon"/>
         <Icon value="Assets\Textures\btn-unit-protoss-archon.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-archon.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -8845,6 +8869,7 @@
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownScienceVessel">
+        <Tooltip value="Button/Tooltip/UScienceVessel"/>
         <Icon value="Assets\Textures\btn-unit-terran-sciencevessel.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-sciencevessel.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -8858,16 +8883,19 @@
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownCarrier">
+        <Tooltip value="Button/Tooltip/Carrier2"/>
         <Icon value="Assets\Textures\btn-unit-protoss-carrier.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-carrier.dds"/>
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownSelendis">
+        <Tooltip value="Button/Tooltip/Selendis2"/>
         <Icon value="Assets\Textures\btn-unit-protoss-carrier-selendis.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-carrier-selendis.dds"/>
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownVorazun">
+        <Tooltip value="Button/Tooltip/Vorazun"/>
         <Icon value="Assets\Textures\btn-unit-protoss-vorazun.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-darktemplar.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -9250,11 +9278,13 @@
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownDrone">
+        <Tooltip value="Button/Tooltip/UDrone"/>
         <Icon value="Assets\Textures\btn-unit-zerg-drone.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-drone.dds"/>
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownFirebat">
+        <Tooltip value="Button/Tooltip/UFirebat"/>
         <Icon value="Assets\Textures\btn-unit-terran-firebat.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-firebat.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -9276,6 +9306,7 @@
         <TooltipFlags index="ShowDuration" value="1"/>
     </CButton>
     <CButton id="CalldownBattlecruiser">
+        <Tooltip value="Button/Tooltip/UBattlecruiser"/>
         <Icon value="Assets\Textures\btn-unit-terran-battlecruiser.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-battlecruiser.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -9290,21 +9321,25 @@
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownBanshee">
+        <Tooltip value="Button/Tooltip/UBanshee"/>
         <Icon value="Assets\Textures\btn-unit-terran-banshee.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-banshee.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownGhost">
+        <Tooltip value="Button/Tooltip/UGhost"/>
         <Icon value="Assets\Textures\btn-unit-terran-ghost.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-ghost.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownHellion">
+        <Tooltip value="Button/Tooltip/UHellion"/>
         <Icon value="Assets\Textures\btn-unit-terran-hellion.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-hellion.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownFenrir">
+        <Tooltip value="Button/Tooltip/Fenrir2"/>
         <Icon value="Assets\Textures\btn-unit-terran-cobra.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-cobra.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -9447,11 +9482,13 @@
         <Icon value="Assets\Textures\btn-unit-zerg-roach.dds"/>
     </CButton>
     <CButton id="CalldownInfestedMarine">
+        <Tooltip value="Button/Tooltip/UInfestedMarine"/>
         <Icon value="Assets\Textures\btn-unit-zerg-infestedmarine.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-infestedmarine.dds"/>
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownInfestedCivilian">
+        <Tooltip value="Button/Tooltip/UInfestedCivilian"/>
         <Icon value="Assets\Textures\btn-unit-zerg-infestedcolonist.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-infestedcolonist.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -9984,6 +10021,7 @@
         <Tooltip value="Button/Tooltip/Purifier"/>
     </CButton>
     <CButton id="CalldownLoki">
+        <Tooltip value="Button/Tooltip/Loki2"/>
         <Icon value="Assets\Textures\btn-unit-terran-battlecruiserloki.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-battlecruiserloki.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -9999,17 +10037,20 @@
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownCorpser">
+        <Tooltip value="Button/Tooltip/Corpser2"/>
         <Icon value="Assets\Textures\btn-unit-zerg-roach-corpser.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-roach-corpser.dds"/>
         <Hotkey value="Button/Hotkey/Roach"/>
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownObserver">
+        <Tooltip value="Button/Tooltip/UObserver"/>
         <Icon value="Assets\Textures\btn-unit-protoss-observer.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-observer.dds"/>
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownOphiotaurus">
+        <Tooltip value="Button/Tooltip/Ophiotaurus"/>
         <Icon value="Assets\Textures\btn-unit-collection-webby-infestor.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-infestor.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -10023,16 +10064,19 @@
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownPredator">
+        <Tooltip value="Button/Tooltip/UPredator"/>
         <Icon value="Assets\Textures\btn-unit-terran-predator.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-predator.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownProbe">
+        <Tooltip value="Button/Tooltip/UProbe"/>
         <Icon value="Assets\Textures\btn-unit-protoss-probe.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-probe.dds"/>
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownHighTemplar">
+        <Tooltip value="Button/Tooltip/UHighTemplar"/>
         <Icon value="Assets\Textures\btn-unit-protoss-hightemplar.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-hightemplar.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -10062,6 +10106,7 @@
         <TooltipFlags index="ShowDuration" value="1"/>
     </CButton>
     <CButton id="CalldownScourge">
+        <Tooltip value="Button/Tooltip/Scourge"/>
         <Icon value="Assets\Textures\btn-unit-zerg-scourge.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-scourge.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -10078,6 +10123,7 @@
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownSwarmQueen">
+        <Tooltip value="Button/Tooltip/USwarmQueen"/>
         <Icon value="Assets\Textures\btn-unit-zerg-queen.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-queen.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -10104,16 +10150,19 @@
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownLeviathan">
+        <Tooltip value="Button/Tooltip/Leviathan2"/>
         <Icon value="Assets\Textures\btn-unit-zerg-leviathan.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-leviathan.dds"/>
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownKerrigan">
+        <Tooltip value="Button/Tooltip/Kerrigan"/>
         <Icon value="Assets\Textures\btn-unit-zerg-kerrigan.dds"/>
         <EditorCategories value="Race:Zerg"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-kerrigan.dds"/>
     </CButton>
     <CButton id="CalldownOverlord">
+        <Tooltip value="Button/Tooltip/UOverlord"/>
         <Icon value="Assets\Textures\btn-unit-zerg-overlord.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-overlord.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -10128,6 +10177,7 @@
         <TooltipFlags index="ShowDuration" value="1"/>
     </CButton>
     <CButton id="CalldownViking">
+        <Tooltip value="Button/Tooltip/UVikingFighter"/>
         <Icon value="Assets\Textures\btn-unit-terran-vikingfighter.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-vikingfighter.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -10146,6 +10196,7 @@
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownMarauder">
+        <Tooltip value="Button/Tooltip/UMarauder"/>
         <Icon value="Assets\Textures\btn-unit-terran-marauder.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-marauder.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -10171,11 +10222,13 @@
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownMedic">
+        <Tooltip value="Button/Tooltip/UMedic"/>
         <Icon value="Assets\Textures\btn-unit-terran-medic.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-medic.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownMedivac">
+        <Tooltip value="Button/Tooltip/UMedivac"/>
         <Icon value="Assets\Textures\btn-unit-terran-medivac.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-medivac.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -10202,43 +10255,51 @@
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownOdin">
+        <Tooltip value="Button/Tooltip/Odin2"/>
         <Icon value="Assets\Textures\btn-unit-terran-odin.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-odin.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownRaven">
+        <Tooltip value="Button/Tooltip/URaven"/>
         <Icon value="Assets\Textures\btn-unit-terran-raven.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-raven.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownReaper">
+        <Tooltip value="Button/Tooltip/UReaper"/>
         <Icon value="Assets\Textures\btn-unit-terran-reaper.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-reaper.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownScout">
+        <Tooltip value="Button/Tooltip/UScout"/>
         <Icon value="Assets\Textures\btn-unit-protoss-scout.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-scout.dds"/>
         <EditorCategories value="Race:Protoss"/>
     </CButton>
     <CButton id="CalldownSCV">
+        <Tooltip value="Button/Tooltip/USCV"/>
         <Icon value="Assets\Textures\btn-unit-terran-scv.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-scv.dds"/>
         <EditorCategories value="Race:Terran"/>
         <Universal value="1"/>
     </CButton>
     <CButton id="CalldownSentry">
+        <Tooltip value="Button/Tooltip/USentry"/>
         <Icon value="Assets\Textures\btn-unit-protoss-sentry.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-sentry.dds"/>
         <EditorCategories value="Race:Protoss"/>
         <Universal value="1"/>
     </CButton>
     <CButton id="CalldownSiegeTank">
+        <Tooltip value="Button/Tooltip/USiegeTank"/>
         <Icon value="Assets\Textures\btn-unit-terran-siegetank.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-siegetank.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownStalker">
+        <Tooltip value="Button/Tooltip/UStalker"/>
         <Icon value="Assets\Textures\btn-unit-protoss-stalker.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-stalker.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -10268,11 +10329,13 @@
         <Tooltip value="Button/Tooltip/Mohandar2"/>
     </CButton>
     <CButton id="CalldownSpectre">
+        <Tooltip value="Button/Tooltip/USpectre"/>
         <Icon value="Assets\Textures\btn-unit-terran-spectre.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-spectre.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownThor">
+        <Tooltip value="Button/Tooltip/UThor"/>
         <Icon value="Assets\Textures\btn-unit-terran-thor.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-thor.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -10284,11 +10347,13 @@
         <Tooltip value="Button/Tooltip/Spotter"/>
     </CButton>
     <CButton id="CalldownSwarmHost">
+        <Tooltip value="Button/Tooltip/USwarmHost"/>
         <Icon value="Assets\Textures\btn-unit-zerg-swarmhost.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-swarmhost.dds"/>
         <EditorCategories value="Race:Zerg"/>
     </CButton>
     <CButton id="CalldownUltralisk">
+        <Tooltip value="Button/Tooltip/UUltralisk"/>
         <Icon value="Assets\Textures\btn-unit-zerg-ultralisk.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-zerg-ultralisk.dds"/>
         <EditorCategories value="Race:Zerg"/>
@@ -10299,6 +10364,7 @@
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownSentryBot">
+        <Tooltip value="Button/Tooltip/USentryBot"/>
         <Icon value="Assets\Textures\btn-unit-terran-ares.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-ares.dds"/>
         <EditorCategories value="Race:Terran"/>
@@ -10402,22 +10468,26 @@
         <Tooltip value="Button/Tooltip/ResearchCustomRifle"/>
     </CButton>
     <CButton id="CalldownVulture">
+        <Tooltip value="Button/Tooltip/UVulture"/>
         <Icon value="Assets\Textures\btn-unit-terran-vulture.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-vulture.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownWraith">
+        <Tooltip value="Button/Tooltip/UWraith"/>
         <Icon value="Assets\Textures\btn-unit-terran-wraith.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-terran-wraith.dds"/>
         <EditorCategories value="Race:Terran"/>
     </CButton>
     <CButton id="CalldownZealot">
+        <Tooltip value="Button/Tooltip/UZealot"/>
         <Icon value="Assets\Textures\btn-unit-protoss-zealot.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-zealot.dds"/>
         <EditorCategories value="Race:Protoss"/>
         <Universal value="1"/>
     </CButton>
     <CButton id="CalldownTempest">
+        <Tooltip value="Button/Tooltip/UTempest"/>
         <Icon value="Assets\Textures\btn-unit-protoss-tempest.dds"/>
         <AlertIcon value="Assets\Textures\btn-unit-protoss-tempest.dds"/>
         <EditorCategories value="Race:Protoss"/>
@@ -11050,84 +11120,68 @@
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-flamethrower.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-flamethrower.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridWeaponSplash"/>
-        <Hotkey value="Button/Hotkey/HeroGridWeaponSplash"/>
     </CButton>
     <CButton id="HeroGridAbilitySplash">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-engine.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-engine.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridAbilitySplash"/>
-        <Hotkey value="Button/Hotkey/HeroGridAbilitySplash"/>
     </CButton>
     <CButton id="HeroGridCooldown">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-supernova.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-supernova.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridCooldown"/>
-        <Hotkey value="Button/Hotkey/HeroGridCooldown"/>
     </CButton>
     <CButton id="HeroGridBuffDuration">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-coolanttower.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-coolanttower.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridBuffDuration"/>
-        <Hotkey value="Button/Hotkey/HeroGridBuffDuration"/>
     </CButton>
     <CButton id="HeroGridInfantry">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-terrazine.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-terrazine.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridInfantry"/>
-        <Hotkey value="Button/Hotkey/HeroGridInfantry"/>
     </CButton>
     <CButton id="HeroGridMechanical">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-terrazine-gray.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-terrazine-gray.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridMechanical"/>
-        <Hotkey value="Button/Hotkey/HeroGridMechanical"/>
     </CButton>
     <CButton id="HeroGridAir">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-terrazine-blue.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-terrazine-blue.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridAir"/>
-        <Hotkey value="Button/Hotkey/HeroGridAir"/>
     </CButton>
     <CButton id="HeroGridHero">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-terrazine-red.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-terrazine-red.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridHero"/>
-        <Hotkey value="Button/Hotkey/HeroGridHero"/>
     </CButton>
     <CButton id="HeroGridRegeneration">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-heart.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-heart.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridRegeneration"/>
-        <Hotkey value="Button/Hotkey/HeroGridRegeneration"/>
     </CButton>
     <CButton id="HeroGridEnergy">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-techlab.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-techlab.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridEnergy"/>
-        <Hotkey value="Button/Hotkey/HeroGridEnergy"/>
     </CButton>
     <CButton id="HeroGridMovement">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-ionthrusters.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-ionthrusters.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridMovement"/>
-        <Hotkey value="Button/Hotkey/HeroGridMovement"/>
     </CButton>
     <CButton id="HeroGridExperience">
         <EditorCategories value="Race:Terran"/>
         <Icon value="Icons\Buttons\btn-custom-terran-gaussguitar.dds"/>
         <AlertIcon value="Icons\Buttons\btn-custom-terran-gaussguitar.dds"/>
-        <AlertTooltip value="Button/Tooltip/HeroGridExperience"/>
-        <Hotkey value="Button/Hotkey/HeroGridExperience"/>
     </CButton>
+    <CButton id="DroneDefense">
+        <TooltipFlags index="ShowRange" value="1"/>
+        <Icon value="Assets\Textures\btn-unit-zerg-drone.dds"/>
+        <AlertIcon value="Assets\Textures\btn-unit-zerg-drone.dds"/>
+        <EditorCategories value="Race:Zerg"/>
+    </CButton>
+    <CButton id="CoeusPaint"><Icon value="Assets\Textures\btn-upgrade-stetmann-lurkertunnelingburstrange.dds"/></CButton>
+    <CButton id="AnnihilatorShieldPlating"><Name value="Button/Name/AnnihilatorShieldPlating"/><Tooltip value="Button/Tooltip/AnnihilatorShieldPlating"/><Icon value="Assets\Textures\btn-upgrade-protoss-fenix-dragoonsuit-platearmor.dds"/><EditorCategories value="Race:Protoss"/></CButton>
 </Catalog>

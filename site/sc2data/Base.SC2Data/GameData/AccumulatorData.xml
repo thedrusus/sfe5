@@ -118,6 +118,168 @@
         <Parameters value="0">
             <AccumulatorArray value="DivinityMultiplier"/>
         </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_FoundrysWardenFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ArtanisOvercharge2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_BlessingOfZerusFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_CrackCocaineFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ShadeInOneFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EvolvedDefilerFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SpotterFrenzyFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PurifyingDestructionDummyFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PoweredPurifierFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ObamiumFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ImmortalShieldFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EvolvedHybridDestroyerFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_LastBastionFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SuperMaleVitalityFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PinpointReachFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_VoidMeldFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_CrazedThreatFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_AscendantHighTemplarFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EvolvedViperFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UnleashedStormFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InfestedMarineTimedLifeFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedSpectreFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedRavenFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedGhostFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedScienceVesselFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PsytrousOxide2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SystemOverdriveStaticFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_IntelligenceFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_AllOutAttackFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InspirationFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_AggressiveMutation2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_NeoconDebuffFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EnchantmentFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_VacuumDustFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_WhoCalledInTheFleet2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ObamacareAlliedFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RepulsionDebuffFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RepulsionDebuffHeroFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_MakeAmericaGreatAgainFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SupportDroneBonus2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_HealingAura22FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_WarpedLandscapeConfusionFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_TacticalRepositionBuffFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_DeadlyChallengeFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_StabilizingCloakFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_TemporalRiftUnit2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InstillFear2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SoEvil2FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InstillFearFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EntrenchedDefenseFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_MindControl3FracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_BrootMentalityFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RiftShieldFracMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_FungalGrowth2FracMult"/>
+        </Parameters>
         <Parameters value="1"/>
     </CAccumulatorArithmetic>
     <CAccumulatorArithmetic id="SpellDamageAdditivesSum">
@@ -150,6 +312,51 @@
         </Parameters>
         <Parameters value="0">
             <AccumulatorArray value="BracedSpellMultiplier"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ArmoredCarapaceTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_StationaryEnergyBeamTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RedirectPowerToArmor30TotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RedirectPowerToArmor50TotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RedirectPowerToArmor70TotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_DevastationRayTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ShadowBlinkTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PummelingForceTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PowerOverwhelmingTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_WhirlwindGustsTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_StunningFrenzyBuffTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_OneMillionDollarsTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ChaoticImbalanceBuffTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_CloakedinShadowTotMult"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RousingSpeechTotMult"/>
         </Parameters>
     </CAccumulatorArithmetic>
     <CAccumulatorBehavior id="SpellboundAmount">
@@ -332,6 +539,15 @@
         <VitalType value="Energy"/>
         <ModificationType value="PerUnitMaxVital"/>
     </CAccumulatorVitals>
+    <CAccumulatorConstant id="Constant0"/>
+    <CAccumulatorSwitch id="SpellboundEnergySafe">
+        <CaseArray Validator="SpellboundHasEnergy" Accumulator="SpellboundEnergy"/>
+        <CaseDefault value="Constant0"/>
+    </CAccumulatorSwitch>
+    <CAccumulatorSwitch id="SpellboundMaxEnergySafe">
+        <CaseArray Validator="SpellboundHasEnergy" Accumulator="SpellboundMaxEnergy"/>
+        <CaseDefault value="Constant0"/>
+    </CAccumulatorSwitch>
     <CAccumulatorArithmetic id="ShieldBurnBonus">
         <Parameters value="0">
             <AccumulatorArray value="CurrrentShieldValue"/>
@@ -406,6 +622,717 @@
             <AccumulatorArray value="BracedSpellAmount"/>
         </Parameters>
         <Parameters value="0.01"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_FoundrysWardenFracAmount">
+        <Behavior value="FoundrysWarden"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_FoundrysWardenFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_FoundrysWardenFracAmount"/>
+        </Parameters>
+        <Parameters value="0.15"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ArtanisOvercharge2FracAmount">
+        <Behavior value="ArtanisOvercharge2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ArtanisOvercharge2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ArtanisOvercharge2FracAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_BlessingOfZerusFracAmount">
+        <Behavior value="BlessingOfZerus"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_BlessingOfZerusFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_BlessingOfZerusFracAmount"/>
+        </Parameters>
+        <Parameters value="0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_CrackCocaineFracAmount">
+        <Behavior value="CrackCocaine"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_CrackCocaineFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_CrackCocaineFracAmount"/>
+        </Parameters>
+        <Parameters value="2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ShadeInOneFracAmount">
+        <Behavior value="ShadeInOne"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ShadeInOneFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ShadeInOneFracAmount"/>
+        </Parameters>
+        <Parameters value="0.1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_EvolvedDefilerFracAmount">
+        <Behavior value="EvolvedDefiler"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_EvolvedDefilerFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EvolvedDefilerFracAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ArmoredCarapaceTotAmount">
+        <Behavior value="ArmoredCarapace"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ArmoredCarapaceTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ArmoredCarapaceTotAmount"/>
+        </Parameters>
+        <Parameters value="0.67"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_SpotterFrenzyFracAmount">
+        <Behavior value="SpotterFrenzy"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_SpotterFrenzyFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SpotterFrenzyFracAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_PurifyingDestructionDummyFracAmount">
+        <Behavior value="PurifyingDestructionDummy"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_PurifyingDestructionDummyFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PurifyingDestructionDummyFracAmount"/>
+        </Parameters>
+        <Parameters value="0.02"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_PoweredPurifierFracAmount">
+        <Behavior value="PoweredPurifier"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_PoweredPurifierFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PoweredPurifierFracAmount"/>
+        </Parameters>
+        <Parameters value="0.35"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_StationaryEnergyBeamTotAmount">
+        <Behavior value="StationaryEnergyBeam"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_StationaryEnergyBeamTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_StationaryEnergyBeamTotAmount"/>
+        </Parameters>
+        <Parameters value="0.33"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_RedirectPowerToArmor30TotAmount">
+        <Behavior value="RedirectPowerToArmor30"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_RedirectPowerToArmor30TotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RedirectPowerToArmor30TotAmount"/>
+        </Parameters>
+        <Parameters value="-0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_RedirectPowerToArmor50TotAmount">
+        <Behavior value="RedirectPowerToArmor50"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_RedirectPowerToArmor50TotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RedirectPowerToArmor50TotAmount"/>
+        </Parameters>
+        <Parameters value="-0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_RedirectPowerToArmor70TotAmount">
+        <Behavior value="RedirectPowerToArmor70"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_RedirectPowerToArmor70TotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RedirectPowerToArmor70TotAmount"/>
+        </Parameters>
+        <Parameters value="-0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ObamiumFracAmount">
+        <Behavior value="Obamium"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ObamiumFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ObamiumFracAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_DevastationRayTotAmount">
+        <Behavior value="DevastationRay"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_DevastationRayTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_DevastationRayTotAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ImmortalShieldFracAmount">
+        <Behavior value="ImmortalShield"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ImmortalShieldFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ImmortalShieldFracAmount"/>
+        </Parameters>
+        <Parameters value="-0.75"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_EvolvedHybridDestroyerFracAmount">
+        <Behavior value="EvolvedHybridDestroyer"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_EvolvedHybridDestroyerFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EvolvedHybridDestroyerFracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_LastBastionFracAmount">
+        <Behavior value="LastBastion"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_LastBastionFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_LastBastionFracAmount"/>
+        </Parameters>
+        <Parameters value="1.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_SuperMaleVitalityFracAmount">
+        <Behavior value="SuperMaleVitality"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_SuperMaleVitalityFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SuperMaleVitalityFracAmount"/>
+        </Parameters>
+        <Parameters value="2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_PinpointReachFracAmount">
+        <Behavior value="PinpointReach"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_PinpointReachFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PinpointReachFracAmount"/>
+        </Parameters>
+        <Parameters value="1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_VoidMeldFracAmount">
+        <Behavior value="VoidMeld"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_VoidMeldFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_VoidMeldFracAmount"/>
+        </Parameters>
+        <Parameters value="0.6"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ShadowBlinkTotAmount">
+        <Behavior value="ShadowBlink"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ShadowBlinkTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ShadowBlinkTotAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_CrazedThreatFracAmount">
+        <Behavior value="CrazedThreat"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_CrazedThreatFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_CrazedThreatFracAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_AscendantHighTemplarFracAmount">
+        <Behavior value="AscendantHighTemplar"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_AscendantHighTemplarFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_AscendantHighTemplarFracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_EvolvedViperFracAmount">
+        <Behavior value="EvolvedViper"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_EvolvedViperFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EvolvedViperFracAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_PummelingForceTotAmount">
+        <Behavior value="PummelingForce"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_PummelingForceTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PummelingForceTotAmount"/>
+        </Parameters>
+        <Parameters value="0.05"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_UnleashedStormFracAmount">
+        <Behavior value="UnleashedStorm"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_UnleashedStormFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UnleashedStormFracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_InfestedMarineTimedLifeFracAmount">
+        <Behavior value="InfestedMarineTimedLife"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_InfestedMarineTimedLifeFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InfestedMarineTimedLifeFracAmount"/>
+        </Parameters>
+        <Parameters value="1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_PowerOverwhelmingTotAmount">
+        <Behavior value="PowerOverwhelming"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_PowerOverwhelmingTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PowerOverwhelmingTotAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_UpgradedSpectreFracAmount">
+        <Behavior value="UpgradedSpectre"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_UpgradedSpectreFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedSpectreFracAmount"/>
+        </Parameters>
+        <Parameters value="0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_UpgradedRavenFracAmount">
+        <Behavior value="UpgradedRaven"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_UpgradedRavenFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedRavenFracAmount"/>
+        </Parameters>
+        <Parameters value="0.15"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_UpgradedGhostFracAmount">
+        <Behavior value="UpgradedGhost"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_UpgradedGhostFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedGhostFracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_UpgradedScienceVesselFracAmount">
+        <Behavior value="UpgradedScienceVessel"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_UpgradedScienceVesselFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_UpgradedScienceVesselFracAmount"/>
+        </Parameters>
+        <Parameters value="0.15"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_PsytrousOxide2FracAmount">
+        <Behavior value="PsytrousOxide2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_PsytrousOxide2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_PsytrousOxide2FracAmount"/>
+        </Parameters>
+        <Parameters value="-0.1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_SystemOverdriveStaticFracAmount">
+        <Behavior value="SystemOverdriveStatic"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_SystemOverdriveStaticFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SystemOverdriveStaticFracAmount"/>
+        </Parameters>
+        <Parameters value="1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_IntelligenceFracAmount">
+        <Behavior value="Intelligence"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_IntelligenceFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_IntelligenceFracAmount"/>
+        </Parameters>
+        <Parameters value="0.001"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_AllOutAttackFracAmount">
+        <Behavior value="AllOutAttack"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_AllOutAttackFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_AllOutAttackFracAmount"/>
+        </Parameters>
+        <Parameters value="0.401"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_InspirationFracAmount">
+        <Behavior value="Inspiration"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_InspirationFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InspirationFracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_WhirlwindGustsTotAmount">
+        <Behavior value="WhirlwindGusts"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_WhirlwindGustsTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_WhirlwindGustsTotAmount"/>
+        </Parameters>
+        <Parameters value="0.02"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_AggressiveMutation2FracAmount">
+        <Behavior value="AggressiveMutation2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_AggressiveMutation2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_AggressiveMutation2FracAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_NeoconDebuffFracAmount">
+        <Behavior value="NeoconDebuff"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_NeoconDebuffFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_NeoconDebuffFracAmount"/>
+        </Parameters>
+        <Parameters value="-0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_EnchantmentFracAmount">
+        <Behavior value="Enchantment"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_EnchantmentFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EnchantmentFracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_VacuumDustFracAmount">
+        <Behavior value="VacuumDust"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_VacuumDustFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_VacuumDustFracAmount"/>
+        </Parameters>
+        <Parameters value="-0.75"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_WhoCalledInTheFleet2FracAmount">
+        <Behavior value="WhoCalledInTheFleet2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_WhoCalledInTheFleet2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_WhoCalledInTheFleet2FracAmount"/>
+        </Parameters>
+        <Parameters value="0.35"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ObamacareAlliedFracAmount">
+        <Behavior value="ObamacareAllied"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ObamacareAlliedFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ObamacareAlliedFracAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_RepulsionDebuffFracAmount">
+        <Behavior value="RepulsionDebuff"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_RepulsionDebuffFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RepulsionDebuffFracAmount"/>
+        </Parameters>
+        <Parameters value="-0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_RepulsionDebuffHeroFracAmount">
+        <Behavior value="RepulsionDebuffHero"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_RepulsionDebuffHeroFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RepulsionDebuffHeroFracAmount"/>
+        </Parameters>
+        <Parameters value="-0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_StunningFrenzyBuffTotAmount">
+        <Behavior value="StunningFrenzyBuff"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_StunningFrenzyBuffTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_StunningFrenzyBuffTotAmount"/>
+        </Parameters>
+        <Parameters value="0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_OneMillionDollarsTotAmount">
+        <Behavior value="OneMillionDollars"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_OneMillionDollarsTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_OneMillionDollarsTotAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_MakeAmericaGreatAgainFracAmount">
+        <Behavior value="MakeAmericaGreatAgain"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_MakeAmericaGreatAgainFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_MakeAmericaGreatAgainFracAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_SupportDroneBonus2FracAmount">
+        <Behavior value="SupportDroneBonus2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_SupportDroneBonus2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SupportDroneBonus2FracAmount"/>
+        </Parameters>
+        <Parameters value="0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_HealingAura22FracAmount">
+        <Behavior value="HealingAura22"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_HealingAura22FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_HealingAura22FracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_WarpedLandscapeConfusionFracAmount">
+        <Behavior value="WarpedLandscapeConfusion"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_WarpedLandscapeConfusionFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_WarpedLandscapeConfusionFracAmount"/>
+        </Parameters>
+        <Parameters value="1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_ChaoticImbalanceBuffTotAmount">
+        <Behavior value="ChaoticImbalanceBuff"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_ChaoticImbalanceBuffTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_ChaoticImbalanceBuffTotAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_TacticalRepositionBuffFracAmount">
+        <Behavior value="TacticalRepositionBuff"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_TacticalRepositionBuffFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_TacticalRepositionBuffFracAmount"/>
+        </Parameters>
+        <Parameters value="0.5"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_DeadlyChallengeFracAmount">
+        <Behavior value="DeadlyChallenge"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_DeadlyChallengeFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_DeadlyChallengeFracAmount"/>
+        </Parameters>
+        <Parameters value="-0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_CloakedinShadowTotAmount">
+        <Behavior value="CloakedinShadow"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_CloakedinShadowTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_CloakedinShadowTotAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_RousingSpeechTotAmount">
+        <Behavior value="RousingSpeech"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_RousingSpeechTotMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RousingSpeechTotAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_StabilizingCloakFracAmount">
+        <Behavior value="StabilizingCloak"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_StabilizingCloakFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_StabilizingCloakFracAmount"/>
+        </Parameters>
+        <Parameters value="0.1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_TemporalRiftUnit2FracAmount">
+        <Behavior value="TemporalRiftUnit2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_TemporalRiftUnit2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_TemporalRiftUnit2FracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_InstillFear2FracAmount">
+        <Behavior value="InstillFear2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_InstillFear2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InstillFear2FracAmount"/>
+        </Parameters>
+        <Parameters value="-0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_SoEvil2FracAmount">
+        <Behavior value="SoEvil2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_SoEvil2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_SoEvil2FracAmount"/>
+        </Parameters>
+        <Parameters value="0.2"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_InstillFearFracAmount">
+        <Behavior value="InstillFear"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_InstillFearFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_InstillFearFracAmount"/>
+        </Parameters>
+        <Parameters value="-0.3"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_EntrenchedDefenseFracAmount">
+        <Behavior value="EntrenchedDefense"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_EntrenchedDefenseFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_EntrenchedDefenseFracAmount"/>
+        </Parameters>
+        <Parameters value="0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_MindControl3FracAmount">
+        <Behavior value="MindControl3"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_MindControl3FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_MindControl3FracAmount"/>
+        </Parameters>
+        <Parameters value="1.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_BrootMentalityFracAmount">
+        <Behavior value="BrootMentality"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_BrootMentalityFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_BrootMentalityFracAmount"/>
+        </Parameters>
+        <Parameters value="0.1"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_RiftShieldFracAmount">
+        <Behavior value="RiftShield"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_RiftShieldFracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_RiftShieldFracAmount"/>
+        </Parameters>
+        <Parameters value="0.15"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorBehavior id="SF_FungalGrowth2FracAmount">
+        <Behavior value="FungalGrowth2"/>
+    </CAccumulatorBehavior>
+    <CAccumulatorArithmetic id="SF_FungalGrowth2FracMult">
+        <Parameters value="0">
+            <AccumulatorArray value="SF_FungalGrowth2FracAmount"/>
+        </Parameters>
+        <Parameters value="-0.25"/>
+        <Operation value="Multiply"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorArithmetic id="SpellMultPlus1">
+        <Parameters value="0">
+            <AccumulatorArray value="SpellDamageMultipliersSum"/>
+        </Parameters>
+        <Parameters value="1"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorArithmetic id="SpellAddPlus1">
+        <Parameters value="0">
+            <AccumulatorArray value="SpellDamageAdditivesSum"/>
+        </Parameters>
+        <Parameters value="1"/>
+    </CAccumulatorArithmetic>
+    <CAccumulatorArithmetic id="SpellDamageFlatCoef">
+        <Parameters value="0">
+            <AccumulatorArray value="SpellAddPlus1"/>
+        </Parameters>
+        <Parameters value="0">
+            <AccumulatorArray value="SpellMultPlus1"/>
+        </Parameters>
         <Operation value="Multiply"/>
     </CAccumulatorArithmetic>
 </Catalog>

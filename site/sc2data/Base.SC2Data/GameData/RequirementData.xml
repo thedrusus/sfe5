@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Catalog>
     <CRequirement id="AceBehaviorRequirement">
         <NodeArray index="Use" Link="CountBehaviorAceCompleteOnlyAtUnit2700645960TechTreeCheat"/>
@@ -136,7 +136,7 @@
     </CRequirement>
     <CRequirement id="NoDemonicDefender">
         <EditorCategories value="Race:Terran,TechType:Upgrade"/>
-        <NodeArray index="Use" Link="CountUpgradeHardCompleteOnly2628105920TechTreeCheat"/>
+        <NodeArray index="Use" Link="OrCountUpgradeDifficulty3Through6"/>
         <NodeArray index="Show" Link="NotCountUpgradeNoDemonicDefenderQueuedOrBetter"/>
     </CRequirement>
     <CRequirement id="RemoteNydusNetwork">
@@ -571,7 +571,7 @@
     </CRequirement>
     <CRequirement id="Maar8">
         <EditorCategories value="Race:Terran,TechType:Unit"/>
-        <NodeArray index="Use" Link="AndTechTreeCheatCountUpgradeHardCompleteOnlyLT1422339649CountUnitMaar22CompleteOnly16"/>
+        <NodeArray index="Use" Link="AndTechTreeCheatCountUpgradeDifficulty3CompleteOnlyLT1422339649CountUnitMaar22CompleteOnly16"/>
     </CRequirement>
     <CRequirement id="RocketLauncherEquipped">
         <NodeArray index="Show" Link="NotCountBehaviorRocketLauncherCompleteOnlyAtUnit"/>
@@ -844,7 +844,7 @@
     </CRequirement>
     <CRequirement id="Hard">
         <EditorCategories value="Race:Terran,TechType:Ability"/>
-        <NodeArray index="Use" Link="CountUpgradeHardCompleteOnly2628105920TechTreeCheat"/>
+        <NodeArray index="Use" Link="OrCountUpgradeDifficulty3Through6"/>
     </CRequirement>
     <CRequirement id="PlanetaryFortressAbilities">
         <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
@@ -1833,5 +1833,64 @@
     </CRequirement>
     <CRequirement id="HeroGridOpen">
         <NodeArray index="Use" Link="LT4202153237CountUpgradeHeroGridSpentQueuedOrBetterTechTreeCheat1"/>
+    </CRequirement>
+    <CRequirement id="Difficulty2">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="OrCountUpgradeDifficulty2Through6"/>
+    </CRequirement>
+    <CRequirement id="Difficulty2Not">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="NotOrCountUpgradeDifficulty2Through6"/>
+    </CRequirement>
+    <CRequirement id="Difficulty4">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="OrCountUpgradeDifficulty4Through6"/>
+    </CRequirement>
+    <CRequirement id="Difficulty4Not">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="NotOrCountUpgradeDifficulty4Through6"/>
+    </CRequirement>
+    <CRequirement id="Difficulty5">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="OrCountUpgradeDifficulty5Through6"/>
+    </CRequirement>
+    <CRequirement id="Difficulty5Not">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="NotOrCountUpgradeDifficulty5Through6"/>
+    </CRequirement>
+    <CRequirement id="Difficulty3Not">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="NotOrCountUpgradeDifficulty3Through6"/>
+    </CRequirement>
+    <CRequirement id="Difficulty6">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="CountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirement>
+    <CRequirement id="Difficulty6Not">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="NotCountUpgradeDifficulty6QueuedOrBetter"/>
+    </CRequirement>
+    <CRequirement id="Difficulty3Through5">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="OrCountUpgradeDifficulty3Through5"/>
+    </CRequirement>
+    <CRequirement id="Difficulty3">
+        <EditorCategories value="Race:Terran,TechType:Upgrade"/>
+        <NodeArray index="Use" Link="OrCountUpgradeDifficulty3Through6"/>
+    </CRequirement>
+    <CRequirement id="HaveNoSpawningDifficulty4">
+        <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="AndNoSpawningDifficulty4"/>
+        <NodeArray index="Use" Link="AndNoSpawningDifficulty4"/>
+    </CRequirement>
+    <CRequirement id="HaveNoSpawningDifficulty5">
+        <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="AndNoSpawningDifficulty5"/>
+        <NodeArray index="Use" Link="AndNoSpawningDifficulty5"/>
+    </CRequirement>
+    <CRequirement id="HaveNoSpawningDifficulty6">
+        <EditorCategories value="Race:Zerg,TechType:Upgrade"/>
+        <NodeArray index="Show" Link="AndNoSpawningDifficulty6"/>
+        <NodeArray index="Use" Link="AndNoSpawningDifficulty6"/>
     </CRequirement>
 </Catalog>
